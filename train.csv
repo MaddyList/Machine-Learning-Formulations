@@ -1,0 +1,501 @@
+ID,SMILES_0,SMILES_1,SMILES_2,SMILES_3,SMILES_4,comp_0,comp_1,comp_2,comp_3,comp_4,label,density,num_components
+0,O=C/C=C/c1ccccc1,,,,,100.0,,,,,trans-Cinnamaldehyde,1.0551026789357545,1
+58,N#Cc1ccccc1,,,,,100.0,,,,,Benzonitrile,1.0034639598688655,1
+57,CCCCOCCOCCOCCCC,,,,,100.0,,,,,Diethylene glycol dibutyl ether,0.8869653626700541,1
+56,N#CCCCCC#N,,,,,100.0,,,,,Hexanedinitrile,0.9115257295521088,1
+55,CCCCCCOCCCCCC,,,,,100.0,,,,,Dihexyl ether,0.780184166421561,1
+54,NCCNCCNCCN,,,,,100.0,,,,,"N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",1.081092266456741,1
+53,OCc1ccco1,,,,,100.0,,,,,Furfuryl alcohol,1.141853381372892,1
+52,CC(O)CCO,,,,,100.0,,,,,"1,3-Butanediol",1.0017119530852907,1
+59,CCN(C=O)CC,,,,,100.0,,,,,"N,N-Diethylformamide",0.9121204773598932,1
+51,CC(C)CC(=O)CC(C)CC(C)C,,,,,100.0,,,,,"2,6,8-Trimethyl-4-nonanone",0.8326346375684183,1
+49,CC(O)COC(C)CO,,,,,100.0,,,,,Dipropylene glycol,1.0258724539803297,1
+48,CC(C)=O,,,,,100.0,,,,,Acetone,0.8089111815084129,1
+47,COCCOCCO,,,,,100.0,,,,,Diethylene glycol monomethyl ether,1.019279953844933,1
+46,CCOCCOCCOCC,,,,,100.0,,,,,Diethylene glycol diethyl ether,0.920177794066886,1
+45,OCCCl,,,,,100.0,,,,,2-Chloroethanol,1.1968660497849235,1
+44,CC(=O)CC(C)(C)O,,,,,100.0,,,,,Diacetone alcohol,0.9773312430577604,1
+43,CCCCOCCO,,,,,100.0,,,,,2-Butoxyethanol,0.8877867435599148,1
+50,NC=O,,,,,100.0,,,,,Formamide,1.143155534400663,1
+60,c1ccncc1,,,,,100.0,,,,,Pyridine,0.9957209417608508,1
+61,CCCCCC#N,,,,,100.0,,,,,Hexanenitrile,0.7798048816769624,1
+62,CC(C)CCSCCC(C)C,,,,,100.0,,,,,Diisopentyl sulfide,0.8460889698852185,1
+80,CCCCOCCOCCO,,,,,100.0,,,,,Diethylene glycol monobutyl ether,0.9525185983475132,1
+79,CC(C)CS,,,,,100.0,,,,,2-Methyl-1-propanethiol,0.8618406285806208,1
+78,CCOc1ccccc1N,,,,,100.0,,,,,2-Ethoxyaniline,1.062688906888221,1
+77,CCCCCCCOC(C)=O,,,,,100.0,,,,,Heptyl acetate,0.8814854650504168,1
+76,OCCCO,,,,,100.0,,,,,"1,3-Propanediol",1.0351253976445616,1
+75,OCCO,,,,,100.0,,,,,"1,2-Ethanediol",1.0864171315564923,1
+74,CCCCCNCCCCC,,,,,100.0,,,,,Dipentylamine,0.7805526618365555,1
+73,OCC(O)CO,,,,,100.0,,,,,Glycerol,1.2195357562325222,1
+72,CCOCC,,,,,100.0,,,,,Diethyl ether,0.7185939084125998,1
+71,CCOC(=O)Cc1ccccc1,,,,,100.0,,,,,Ethyl phenylacetate,1.0574451240899054,1
+70,c1ccc2scnc2c1,,,,,100.0,,,,,Benzothiazole,1.2254779697146605,1
+69,OCCOCCOCCO,,,,,100.0,,,,,Triethylene glycol,1.1184603830365467,1
+68,CC(C)CC(=O)CC(C)C,,,,,100.0,,,,,"2,6-Dimethyl-4-heptanone",0.8223434024929304,1
+67,CCOC(=O)c1ccccc1,,,,,100.0,,,,,Ethyl benzoate,1.069132084448267,1
+65,CC(C)CCC(=O)O,,,,,100.0,,,,,4-Methylpentanoic acid,0.9477320326134964,1
+64,CCCCOC(C)=O,,,,,100.0,,,,,Butyl acetate,0.8954424163849599,1
+63,SCc1ccccc1,,,,,100.0,,,,,Benzenemethanethiol,1.0774947130654122,1
+42,CC(C)NC(C)C,,,,,100.0,,,,,Diisopropylamine,0.7498135996147738,1
+41,OCCNCCO,,,,,100.0,,,,,Diethanolamine,1.0901990496296194,1
+66,CCCCOP(=O)(OCCCC)OCCCC,,,,,100.0,,,,,Tributyl phosphate,0.9889458894996166,1
+39,NCCNCCN,,,,,100.0,,,,,Bis(2-aminoethyl)amine,1.0832275985612485,1
+16,OCC(O)CCl,,,,,100.0,,,,,"3-Chloro-1,2-propanediol",1.2855804786809109,1
+15,CCCCCCCCCCCCCCO,,,,,100.0,,,,,1-Tetradecanol,0.8371811578510977,1
+14,O=Cc1ccccc1,,,,,100.0,,,,,Benzaldehyde,1.0478095915114791,1
+13,CC(=O)CC(C)C,,,,,100.0,,,,,4-Methyl-2-pentanone,0.8223790013624687,1
+12,CCCCO,,,,,100.0,,,,,1-Butanol,0.802163231498488,1
+11,CCCCCCCCO,,,,,100.0,,,,,1-Octanol,0.8166710214755409,1
+10,COCCO,,,,,100.0,,,,,2-Methoxyethanol,0.9570576802219516,1
+17,CCCCOC(=O)OCCCC,,,,,100.0,,,,,Dibutyl carbonate,0.9414368194946086,1
+9,COc1ccc(C=O)cc1,,,,,100.0,,,,,4-Methoxybenzaldehyde,1.1065436724073232,1
+7,CCCN(CCC)c1ccccc1,,,,,100.0,,,,,"N,N-Dipropylaniline",0.9114182134469394,1
+6,c1ccccc1,,,,,100.0,,,,,Benzene,0.8972040657690719,1
+5,CCOC(=O)CCl,,,,,100.0,,,,,Ethyl chloroacetate,1.1618447761833912,1
+4,CCOCCO,,,,,100.0,,,,,2-Ethoxyethanol,0.9212175217191744,1
+3,CSSC,,,,,100.0,,,,,Dimethyl disulfide,1.0759915017043975,1
+2,CC(C)(N)CO,,,,,100.0,,,,,2-Amino-2-methyl-1-propanol,0.9928837825263156,1
+1,CC(=O)OCCC(C)C,,,,,100.0,,,,,Isopentyl acetate,0.8920634987181291,1
+8,CN(C)c1ccccc1,,,,,100.0,,,,,"N,N-Dimethylaniline",0.9602449078248724,1
+19,OCc1ccccc1,,,,,100.0,,,,,Benzyl alcohol,1.0477015963637375,1
+18,c1ccc(COCc2ccccc2)cc1,,,,,100.0,,,,,Dibenzyl ether,1.0577908361992971,1
+21,ClC(Cl)Cl,,,,,100.0,,,,,Trichloromethane,1.525599645397875,1
+38,CCO,,,,,100.0,,,,,Ethanol,0.799823364707553,1
+37,CCOCCOCCO,,,,,100.0,,,,,Diethylene glycol monoethyl ether,0.9883136883542692,1
+36,CC(=O)OCCBr,,,,,100.0,,,,,2-Bromoethyl acetate,1.5790455808075026,1
+35,CC(C)CCO,,,,,100.0,,,,,3-Methyl-1-butanol,0.8166412530494356,1
+34,CCCCOCCCC,,,,,100.0,,,,,Dibutyl ether,0.7552521425209454,1
+33,CC(O)CO,,,,,100.0,,,,,"1,2-Propanediol",1.0246170510169086,1
+32,CCCCNCCCC,,,,,100.0,,,,,Dibutylamine,0.7608396453886905,1
+31,CCOP(=O)(OCC)OCC,,,,,100.0,,,,,Triethyl phosphate,1.0847322552610843,1
+20,CCCC[C@@H](O)CC,,,,,100.0,,,,,"3-Heptanol, (S)-",0.8172711608065498,1
+30,CC(O)C(C)O,,,,,100.0,,,,,"2,3-Butanediol",0.991339864049338,1
+28,CC(=O)C(C)C,,,,,100.0,,,,,3-Methyl-2-butanone,0.8236519420477992,1
+27,C[N+](=O)[O-],,,,,100.0,,,,,Nitromethane,1.1043892455922732,1
+26,CCOC(=O)/C=C/c1ccccc1,,,,,100.0,,,,,Ethyl trans-cinnamate,1.0693878331190747,1
+25,CCC(CC)C(=O)O,,,,,100.0,,,,,2-Ethylbutanoic acid,0.9455449538105336,1
+24,CCSC#N,,,,,100.0,,,,,Ethyl thiocyanate,0.9700430113819196,1
+23,ClC(Cl)(Cl)Cl,,,,,100.0,,,,,Tetrachloromethane,1.6884840482321724,1
+22,CCCCCCCCCCCCCCCCCO,,,,,100.0,,,,,1-Heptadecanol,0.8361550473988075,1
+29,CCCCC(CC)CO,,,,,100.0,,,,,2-Ethyl-1-hexanol,0.8280870019331783,1
+40,Cc1ccccc1O,,,,,100.0,,,,,o-Cresol,1.0678183064019786,1
+242,CC(C)CCC(=O)O,CCOP(=O)(OCC)OCC,,,,50.0,50.0,,,,4-Methylpentanoic acid|Triethyl phosphate,1.0208458674700456,2
+775,CCCCO,CC(C)(N)CO,,,,50.0,50.0,,,,1-Butanol|2-Amino-2-methyl-1-propanol,0.8923850590144847,2
+424,OCCO,CCN(C=O)CC,,,,50.0,50.0,,,,"1,2-Ethanediol|N,N-Diethylformamide",0.983759832144017,2
+261,OCCCO,CCOc1ccccc1N,,,,50.0,50.0,,,,"1,3-Propanediol|2-Ethoxyaniline",1.0470991196757935,2
+650,CC(O)COC(C)CO,NCCNCCNCCN,,,,50.0,50.0,,,,"Dipropylene glycol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",1.0583187647250611,2
+129,CCCCC(CC)CO,OCc1ccco1,,,,50.0,50.0,,,,2-Ethyl-1-hexanol|Furfuryl alcohol,0.9613429230079116,2
+676,OCCNCCO,c1ccncc1,,,,50.0,50.0,,,,Diethanolamine|Pyridine,1.0411018361423294,2
+362,OCc1ccco1,c1ccncc1,,,,50.0,50.0,,,,Furfuryl alcohol|Pyridine,1.0659473216109632,2
+451,CCCCO,CSSC,,,,50.0,50.0,,,,1-Butanol|Dimethyl disulfide,0.9159378059815964,2
+393,CCCCCCCCCCCCCCO,CCOP(=O)(OCC)OCC,,,,50.0,50.0,,,,1-Tetradecanol|Triethyl phosphate,0.9360718287625616,2
+550,CCOCCO,CC(C)NC(C)C,,,,50.0,50.0,,,,2-Ethoxyethanol|Diisopropylamine,0.8441142790962176,2
+463,CC(=O)CC(C)C,c1ccccc1,,,,50.0,50.0,,,,4-Methyl-2-pentanone|Benzene,0.8584293414637629,2
+159,CCO,CCCCCC#N,,,,50.0,50.0,,,,Ethanol|Hexanenitrile,0.7790455273856759,2
+645,CCOCC,ClC(Cl)Cl,,,,50.0,50.0,,,,Diethyl ether|Trichloromethane,0.993477629959264,2
+355,CC(=O)CC(C)C,ClC(Cl)(Cl)Cl,,,,50.0,50.0,,,,4-Methyl-2-pentanone|Tetrachloromethane,1.1138747863187684,2
+489,c1ccc(COCc2ccccc2)cc1,ClC(Cl)Cl,,,,50.0,50.0,,,,Dibenzyl ether|Trichloromethane,1.258307883987786,2
+447,CC(O)COC(C)CO,Cc1ccccc1O,,,,50.0,50.0,,,,Dipropylene glycol|o-Cresol,1.0507412611553504,2
+223,c1ccc2scnc2c1,c1ccncc1,,,,50.0,50.0,,,,Benzothiazole|Pyridine,1.1033556287250863,2
+693,CCOCCOCCOCC,ClC(Cl)Cl,,,,50.0,50.0,,,,Diethylene glycol diethyl ether|Trichloromethane,1.163038095193175,2
+2590,CC(=O)CC(C)(C)O,NC=O,OCc1ccco1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,Diacetone alcohol|Formamide|Furfuryl alcohol,1.0862090264710105,3
+2309,CCOCC,CCOCCOCCO,ClC(Cl)Cl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,Diethyl ether|Diethylene glycol monoethyl ether|Trichloromethane,0.9996310337700522,3
+1727,CCCCO,CCOCC,CCO,,,33.333333333333336,33.333333333333336,33.333333333333336,,,1-Butanol|Diethyl ether|Ethanol,0.7715808191866061,3
+2909,CCO,NCCNCCNCCN,CCOP(=O)(OCC)OCC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Ethanol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine|Triethyl phosphate",0.9760525408418884,3
+1841,CCCC[C@@H](O)CC,CC(C)=O,CCOP(=O)(OCC)OCC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"3-Heptanol, (S)-|Acetone|Triethyl phosphate",0.8886248170928656,3
+3013,CCOCCO,CCO,NCCNCCNCCN,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"2-Ethoxyethanol|Ethanol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.9278013194490278,3
+1712,NCCNCCN,CCO,NCCNCCNCCN,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Bis(2-aminoethyl)amine|Ethanol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.9819773073425324,3
+2205,CC(C)=O,SCc1ccccc1,CN(C)c1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Acetone|Benzenemethanethiol|N,N-Dimethylaniline",0.9459540914884468,3
+2043,CC(C)(N)CO,CCCCOC(C)=O,CN(C)c1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"2-Amino-2-methyl-1-propanol|Butyl acetate|N,N-Dimethylaniline",0.946180625716416,3
+3333,CC(C)=O,CC(=O)CC(C)(C)O,CCO,,,33.333333333333336,33.333333333333336,33.333333333333336,,,Acetone|Diacetone alcohol|Ethanol,0.8560209024531877,3
+2166,CCOCCO,CC(C)=O,CCOC(=O)Cc1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethoxyethanol|Acetone|Ethyl phenylacetate,0.9234748335865482,3
+3060,CCOCCO,CC(=O)C(C)C,CCCCCCCOC(C)=O,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethoxyethanol|3-Methyl-2-butanone|Heptyl acetate,0.8723262886136761,3
+3161,CCO,OCc1ccco1,C[N+](=O)[O-],,,33.333333333333336,33.333333333333336,33.333333333333336,,,Ethanol|Furfuryl alcohol|Nitromethane,0.9875280135089816,3
+2155,CCC(CC)C(=O)O,c1ccccc1,CCO,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethylbutanoic acid|Benzene|Ethanol,0.880550531902175,3
+2212,CC(C)CCC(=O)O,CC(C)=O,ClC(Cl)Cl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,4-Methylpentanoic acid|Acetone|Trichloromethane,1.0314101397749558,3
+1766,CCOc1ccccc1N,CC(C)=O,CCCCCNCCCCC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethoxyaniline|Acetone|Dipentylamine,0.8722849641277058,3
+3287,CC(C)CCC(=O)O,c1ccccc1,CCO,,,33.333333333333336,33.333333333333336,33.333333333333336,,,4-Methylpentanoic acid|Benzene|Ethanol,0.8689791380153651,3
+1699,OCc1ccco1,CN(C)c1ccccc1,CCCN(CCC)c1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Furfuryl alcohol|N,N-Dimethylaniline|N,N-Dipropylaniline",0.99825913678341,3
+2191,CCCCO,CC(C)(N)CO,OCC(O)CO,,,33.333333333333336,33.333333333333336,33.333333333333336,,,1-Butanol|2-Amino-2-methyl-1-propanol|Glycerol,0.9837864197224344,3
+1822,CCCCCCCCO,CCCCOCCCC,OCc1ccco1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,1-Octanol|Dibutyl ether|Furfuryl alcohol,0.8827835570233679,3
+927,CCCN(CCC)c1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"N,N-Dipropylaniline|Pyridine|Tetrachloromethane",1.114603734331102,3
+2713,CC(=O)C(C)C,c1ccccc1,CCCCOC(=O)OCCCC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,3-Methyl-2-butanone|Benzene|Dibutyl carbonate,0.8841901955706544,3
+1632,CC(C)=O,CCOCCOCCO,c1ccncc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,Acetone|Diethylene glycol monoethyl ether|Pyridine,0.9285113933941032,3
+2390,OCCCO,CCCCCCCCO,OCc1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"1,3-Propanediol|1-Octanol|Benzyl alcohol",0.9470169836247048,3
+2725,OCCCO,CCCCCNCCCCC,ClC(Cl)Cl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"1,3-Propanediol|Dipentylamine|Trichloromethane",1.0494852465909257,3
+1808,CC(C)CC(=O)CC(C)C,c1ccccc1,CCO,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"2,6-Dimethyl-4-heptanone|Benzene|Ethanol",0.8337003803762844,3
+2912,OCCO,CCCCCCCCO,CCCCC(CC)CO,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"1,2-Ethanediol|1-Octanol|2-Ethyl-1-hexanol",0.8864577965150323,3
+3429,NC=O,OCc1ccco1,c1ccncc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,Formamide|Furfuryl alcohol|Pyridine,1.092592582477996,3
+2579,c1ccc2scnc2c1,OCc1ccco1,CN(C)c1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Benzothiazole|Furfuryl alcohol|N,N-Dimethylaniline",1.100832623432925,3
+3390,CCOCCO,c1ccccc1,O=C/C=C/c1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethoxyethanol|Benzene|trans-Cinnamaldehyde,0.9618827082937054,3
+1606,CC(C)CS,CC(C)=O,CCOCC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Methyl-1-propanethiol|Acetone|Diethyl ether,0.8002775822822151,3
+2839,SCc1ccccc1,CN(C)c1ccccc1,c1ccncc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Benzenemethanethiol|N,N-Dimethylaniline|Pyridine",1.009121914509857,3
+1922,CCCCOCCO,CC(C)=O,CCO,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Butoxyethanol|Acetone|Ethanol,0.8295697729155791,3
+2954,CCO,OCC(O)CO,CCN(C=O)CC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Ethanol|Glycerol|N,N-Diethylformamide",0.9490597863722168,3
+3464,CC(=O)C(C)C,c1ccc(COCc2ccccc2)cc1,CCCCCNCCCCC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,3-Methyl-2-butanone|Dibenzyl ether|Dipentylamine,0.8750988882072829,3
+1619,OCCCO,OCc1ccco1,N#CCCCCC#N,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"1,3-Propanediol|Furfuryl alcohol|Hexanedinitrile",1.0261226809524495,3
+3076,c1ccccc1,CC(C)CCSCCC(C)C,c1ccncc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,Benzene|Diisopentyl sulfide|Pyridine,0.9138288807637216,3
+3096,c1ccccc1,NCCNCCNCCN,CCCN(CCC)c1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Benzene|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine|N,N-Dipropylaniline",0.954509901669956,3
+1733,CC(C)=O,CCN(C=O)CC,ClC(Cl)Cl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Acetone|N,N-Diethylformamide|Trichloromethane",1.0130250114709172,3
+2120,CC(O)C(C)O,CCCCCNCCCCC,ClC(Cl)Cl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"2,3-Butanediol|Dipentylamine|Trichloromethane",1.026582710051576,3
+2739,OCCCO,CC(C)=O,c1ccncc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"1,3-Propanediol|Acetone|Pyridine",0.9418413070484556,3
+1673,NCCNCCN,ClC(Cl)Cl,CCOP(=O)(OCC)OCC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,Bis(2-aminoethyl)amine|Trichloromethane|Triethyl phosphate,1.2037830225105577,3
+3457,CCCCO,CC(C)=O,CCCN(CCC)c1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"1-Butanol|Acetone|N,N-Dipropylaniline",0.8356552116961886,3
+1653,CCOC(=O)c1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,Ethyl benzoate|Pyridine|Tetrachloromethane,1.1800755948255677,3
+2146,CCOCCO,CC(C)=O,CCO,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethoxyethanol|Acetone|Ethanol,0.8423624650953251,3
+2650,CCCCO,CCCCC(CC)CO,CN(C)c1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"1-Butanol|2-Ethyl-1-hexanol|N,N-Dimethylaniline",0.8555404024115092,3
+2204,CCCCO,CC(=O)CC(C)C,CCOCC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,1-Butanol|4-Methyl-2-pentanone|Diethyl ether,0.787126674171124,3
+3148,CCCCC(CC)CO,OCc1ccco1,c1ccncc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethyl-1-hexanol|Furfuryl alcohol|Pyridine,0.9781538019123682,3
+1731,CCOCCO,c1ccccc1,ClC(Cl)Cl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethoxyethanol|Benzene|Trichloromethane,1.0588303129442314,3
+1027,CCOCCO,CC(C)=O,CCOC(=O)CCl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethoxyethanol|Acetone|Ethyl chloroacetate,0.9437631512719792,3
+3407,c1ccccc1,CCOCC,CCCN(CCC)c1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Benzene|Diethyl ether|N,N-Dipropylaniline",0.8457248678805246,3
+1391,CCOCC,CCOCCOCCOCC,NCCNCCNCCN,,,33.333333333333336,33.333333333333336,33.333333333333336,,,"Diethyl ether|Diethylene glycol diethyl ether|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.8982765672907584,3
+2106,CC(=O)C(C)C,c1ccccc1,CCOC(=O)Cc1ccccc1,,,33.333333333333336,33.333333333333336,33.333333333333336,,,3-Methyl-2-butanone|Benzene|Ethyl phenylacetate,0.9182791688859236,3
+2623,CCCCC(CC)CO,CC(C)=O,CCOCC,,,33.333333333333336,33.333333333333336,33.333333333333336,,,2-Ethyl-1-hexanol|Acetone|Diethyl ether,0.7867634286768593,3
+2176,CCOCCOCCO,CCCCCNCCCCC,ClC(Cl)Cl,,,33.333333333333336,33.333333333333336,33.333333333333336,,,Diethylene glycol monoethyl ether|Dipentylamine|Trichloromethane,1.0285044049943832,3
+6884,CC(C)CCO,O=Cc1ccccc1,c1ccccc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,3-Methyl-1-butanol|Benzaldehyde|Benzene|Tetrachloromethane,1.03563251513308,4
+6295,CCOCCO,CC(=O)C(C)C,CCCCCCOCCCCCC,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,2-Ethoxyethanol|3-Methyl-2-butanone|Dihexyl ether|Trichloromethane,0.9565519246300408,4
+5948,CCCCO,CCO,OCc1ccco1,c1ccncc1,,25.0,25.0,25.0,25.0,,1-Butanol|Ethanol|Furfuryl alcohol|Pyridine,0.919912541393216,4
+9313,CC(=O)C(C)C,CCO,CCN(C=O)CC,CCOP(=O)(OCC)OCC,,25.0,25.0,25.0,25.0,,"3-Methyl-2-butanone|Ethanol|N,N-Diethylformamide|Triethyl phosphate",0.8863833492750416,4
+6489,CCCCC(CC)CO,CC(C)=O,CCOCC,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"2-Ethyl-1-hexanol|Acetone|Diethyl ether|N,N-Dimethylaniline",0.8273947877873542,4
+6920,OCCCO,CCCCCCCCO,CC(C)(N)CO,O=Cc1ccccc1,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|1-Octanol|2-Amino-2-methyl-1-propanol|Benzaldehyde",0.9686610472867504,4
+7602,OCCCO,CCOc1ccccc1N,NCCNCCNCCN,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|2-Ethoxyaniline|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine|Trichloromethane",1.1599957698281746,4
+7776,CC(C)=O,CSSC,OCc1ccco1,c1ccncc1,,25.0,25.0,25.0,25.0,,Acetone|Dimethyl disulfide|Furfuryl alcohol|Pyridine,0.9991032600103136,4
+9111,CCCCCCCCCCCCCCCCCO,CC(C)=O,c1ccccc1,NCCNCCNCCN,,25.0,25.0,25.0,25.0,,"1-Heptadecanol|Acetone|Benzene|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.8953650181741288,4
+6029,OCCCO,CCCCCCCCO,O=Cc1ccccc1,CC(=O)CC(C)(C)O,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|1-Octanol|Benzaldehyde|Diacetone alcohol",0.9642070417609232,4
+6669,CCOCC,CCO,CCSC#N,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"Diethyl ether|Ethanol|Ethyl thiocyanate|N,N-Dimethylaniline",0.8566355052626166,4
+7424,CCOCCO,CC(=O)C(C)C,CCO,CCCCCC#N,,25.0,25.0,25.0,25.0,,2-Ethoxyethanol|3-Methyl-2-butanone|Ethanol|Hexanenitrile,0.8248267268082777,4
+4227,CCCCO,CC(C)CCO,CCO,c1ccncc1,,25.0,25.0,25.0,25.0,,1-Butanol|3-Methyl-1-butanol|Ethanol|Pyridine,0.8457545958859987,4
+9529,OCCCl,CCCC[C@@H](O)CC,NCCNCCNCCN,CCOP(=O)(OCC)OCC,,25.0,25.0,25.0,25.0,,"2-Chloroethanol|3-Heptanol, (S)-|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine|Triethyl phosphate",1.0256147323930944,4
+4866,CC(=O)C(C)C,CCOCC,CCOCCOCCO,CCO,,25.0,25.0,25.0,25.0,,3-Methyl-2-butanone|Diethyl ether|Diethylene glycol monoethyl ether|Ethanol,0.8211231281998405,4
+5228,CCOCCO,c1ccccc1,CCO,CCOC(=O)CCl,,25.0,25.0,25.0,25.0,,2-Ethoxyethanol|Benzene|Ethanol|Ethyl chloroacetate,0.9296983019967778,4
+7907,CC(C)(N)CO,O=Cc1ccccc1,c1ccccc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,2-Amino-2-methyl-1-propanol|Benzaldehyde|Benzene|Tetrachloromethane,1.0843390042060808,4
+4041,CCCCC(CC)CO,O=Cc1ccccc1,CN(C)c1ccccc1,c1ccncc1,,25.0,25.0,25.0,25.0,,"2-Ethyl-1-hexanol|Benzaldehyde|N,N-Dimethylaniline|Pyridine",0.9492152675584578,4
+9322,CC(C)CS,CCO,c1ccncc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,2-Methyl-1-propanethiol|Ethanol|Pyridine|Tetrachloromethane,1.0007563085766351,4
+5989,CC(=O)C(C)C,CC(C)=O,COCCOCCO,CCCCCNCCCCC,,25.0,25.0,25.0,25.0,,3-Methyl-2-butanone|Acetone|Diethylene glycol monomethyl ether|Dipentylamine,0.84426457899371,4
+4779,CC(C)=O,CN(C)c1ccccc1,C[N+](=O)[O-],c1ccncc1,,25.0,25.0,25.0,25.0,,"Acetone|N,N-Dimethylaniline|Nitromethane|Pyridine",0.9587503310465432,4
+5673,CCCCO,CC(C)CS,CCOCC,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,1-Butanol|2-Methyl-1-propanethiol|Diethyl ether|Tetrachloromethane,0.9217483097108216,4
+6312,CCCCCCCCO,CC(C)CCO,O=Cc1ccccc1,CCOCC,,25.0,25.0,25.0,25.0,,1-Octanol|3-Methyl-1-butanol|Benzaldehyde|Diethyl ether,0.8483472930294522,4
+5233,CCCCCCCCO,CC(=O)CC(C)(C)O,CCO,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"1-Octanol|Diacetone alcohol|Ethanol|N,N-Dimethylaniline",0.8758566066951238,4
+6183,CCCCO,CC(C)=O,CCO,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"1-Butanol|Acetone|Ethanol|N,N-Dimethylaniline",0.8412355153127449,4
+8813,CC(C)=O,CCO,CN(C)c1ccccc1,C[N+](=O)[O-],,25.0,25.0,25.0,25.0,,"Acetone|Ethanol|N,N-Dimethylaniline|Nitromethane",0.901072655925172,4
+5052,CCCCO,CCCCCCCCO,CC(C)(N)CO,CCCCOC(C)=O,,25.0,25.0,25.0,25.0,,1-Butanol|1-Octanol|2-Amino-2-methyl-1-propanol|Butyl acetate,0.8664480182531453,4
+8411,SCc1ccccc1,CCO,c1ccncc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,Benzenemethanethiol|Ethanol|Pyridine|Tetrachloromethane,1.0619905053242165,4
+3680,CCCCCCCCO,O=Cc1ccccc1,CC(=O)CC(C)(C)O,OCc1ccco1,,25.0,25.0,25.0,25.0,,1-Octanol|Benzaldehyde|Diacetone alcohol|Furfuryl alcohol,0.9867535070077036,4
+9029,OCCO,CC(C)=O,OCCNCCO,CCO,,25.0,25.0,25.0,25.0,,"1,2-Ethanediol|Acetone|Diethanolamine|Ethanol",0.9345891554772128,4
+8544,c1ccccc1,CCOCC,CCCCOCCOCCO,c1ccncc1,,25.0,25.0,25.0,25.0,,Benzene|Diethyl ether|Diethylene glycol monobutyl ether|Pyridine,0.8823533281493444,4
+6620,CCCCOC(C)=O,CCOCC,c1ccncc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,Butyl acetate|Diethyl ether|Pyridine|Tetrachloromethane,0.9860750590705883,4
+8244,CCCCO,CCCCCCCCO,CCOCC,CCO,,25.0,25.0,25.0,25.0,,1-Butanol|1-Octanol|Diethyl ether|Ethanol,0.7779301526224708,4
+7556,CCCCCCCCO,CC(C)=O,CCCCOCCCC,CCO,,25.0,25.0,25.0,25.0,,1-Octanol|Acetone|Dibutyl ether|Ethanol,0.792803646623758,4
+4239,CCCCCCCCO,CCCCC(CC)CO,CC(C)=O,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,1-Octanol|2-Ethyl-1-hexanol|Acetone|Tetrachloromethane,0.9395559348484605,4
+7819,CC(C)=O,c1ccccc1,CN(C)c1ccccc1,c1ccncc1,,25.0,25.0,25.0,25.0,,"Acetone|Benzene|N,N-Dimethylaniline|Pyridine",0.91665732807273,4
+9470,CCCCOCCO,c1ccccc1,CCOCC,NCCNCCNCCN,,25.0,25.0,25.0,25.0,,"2-Butoxyethanol|Benzene|Diethyl ether|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.8864720889864555,4
+9428,CCCCCCCCO,CC(C)CCO,c1ccccc1,CCOCC,,25.0,25.0,25.0,25.0,,1-Octanol|3-Methyl-1-butanol|Benzene|Diethyl ether,0.8089463508653157,4
+5194,CC(C)CC(=O)CC(C)CC(C)C,OCCCl,CC(=O)C(C)C,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,"2,6,8-Trimethyl-4-nonanone|2-Chloroethanol|3-Methyl-2-butanone|Trichloromethane",1.024306122293471,4
+4079,CCCCCCCCO,CC(C)CCO,CCCCOC(C)=O,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"1-Octanol|3-Methyl-1-butanol|Butyl acetate|N,N-Dimethylaniline",0.8620434997716564,4
+6761,OCCCO,CC(C)=O,CC(C)NC(C)C,NCCNCCNCCN,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|Acetone|Diisopropylamine|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.9240690738456768,4
+6618,CCOCC,COCCOCCO,CCO,c1ccncc1,,25.0,25.0,25.0,25.0,,Diethyl ether|Diethylene glycol monomethyl ether|Ethanol|Pyridine,0.8722073927459455,4
+7525,CCCCO,OCc1ccco1,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,"1-Butanol|Furfuryl alcohol|N,N-Dimethylaniline|Tetrachloromethane",1.0713512852383202,4
+5796,CCOCCO,CC(C)=O,c1ccccc1,c1ccncc1,,25.0,25.0,25.0,25.0,,2-Ethoxyethanol|Acetone|Benzene|Pyridine,0.9038142977180372,4
+6206,CC(=O)C(C)C,CCO,CCCCOP(=O)(OCCCC)OCCCC,CCOP(=O)(OCC)OCC,,25.0,25.0,25.0,25.0,,3-Methyl-2-butanone|Ethanol|Tributyl phosphate|Triethyl phosphate,0.9045575644569545,4
+6337,CCCCO,CC(C)CCO,CCO,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,1-Butanol|3-Methyl-1-butanol|Ethanol|Tetrachloromethane,0.9229968851754536,4
+4716,CC(C)=O,SCc1ccccc1,CCOCC,OCc1ccco1,,25.0,25.0,25.0,25.0,,Acetone|Benzenemethanethiol|Diethyl ether|Furfuryl alcohol,0.9211865675034944,4
+4007,OCCCO,CC(=O)C(C)C,CC(C)CCC(=O)O,CCCCCNCCCCC,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|3-Methyl-2-butanone|4-Methylpentanoic acid|Dipentylamine",0.8873907432092968,4
+7165,CCCCCCCCO,CC(C)=O,CCO,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"1-Octanol|Acetone|Ethanol|N,N-Dimethylaniline",0.8387799748751544,4
+7361,CC(C)=O,N#Cc1ccccc1,CCO,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"Acetone|Benzonitrile|Ethanol|N,N-Dimethylaniline",0.8820248615539873,4
+8717,CC(C)=O,CCOCC,CC(C)CCSCCC(C)C,CCO,,25.0,25.0,25.0,25.0,,Acetone|Diethyl ether|Diisopentyl sulfide|Ethanol,0.795396323269447,4
+9165,c1ccccc1,CCOCC,CCOCCOCCOCC,CCO,,25.0,25.0,25.0,25.0,,Benzene|Diethyl ether|Diethylene glycol diethyl ether|Ethanol,0.8354628251864358,4
+8972,CCCCO,O=Cc1ccccc1,OCc1ccccc1,CCO,,25.0,25.0,25.0,25.0,,1-Butanol|Benzaldehyde|Benzyl alcohol|Ethanol,0.9153436866282604,4
+6096,O=Cc1ccccc1,OCc1ccccc1,CN(C)c1ccccc1,C[N+](=O)[O-],,25.0,25.0,25.0,25.0,,"Benzaldehyde|Benzyl alcohol|N,N-Dimethylaniline|Nitromethane",1.046606585799079,4
+4364,CCOCCO,c1ccccc1,CCCCCNCCCCC,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,2-Ethoxyethanol|Benzene|Dipentylamine|Trichloromethane,0.9694376288080612,4
+4027,CC(C)=O,CCOCC,CCOCCOCCOCC,NCCNCCNCCN,,25.0,25.0,25.0,25.0,,"Acetone|Diethyl ether|Diethylene glycol diethyl ether|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.8629268373053897,4
+4155,CCCCO,CCOCC,CCCN(CCC)c1ccccc1,c1ccncc1,,25.0,25.0,25.0,25.0,,"1-Butanol|Diethyl ether|N,N-Dipropylaniline|Pyridine",0.8534755940391325,4
+9183,CCCCO,c1ccccc1,CCOCC,CSSC,,25.0,25.0,25.0,25.0,,1-Butanol|Benzene|Diethyl ether|Dimethyl disulfide,0.862335613001667,4
+8423,OCCCl,CC(C)=O,CCN(C=O)CC,CCOP(=O)(OCC)OCC,,25.0,25.0,25.0,25.0,,"2-Chloroethanol|Acetone|N,N-Diethylformamide|Triethyl phosphate",0.9784196305168348,4
+5862,CCOCCO,CCOCC,NCCNCCNCCN,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,"2-Ethoxyethanol|Diethyl ether|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine|Trichloromethane",1.0055661106441536,4
+8319,CC(C)=O,CCO,C[N+](=O)[O-],ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,Acetone|Ethanol|Nitromethane|Tetrachloromethane,0.9961565702704712,4
+7909,OCCCO,CC(C)=O,CC(=O)CC(C)(C)O,c1ccncc1,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|Acetone|Diacetone alcohol|Pyridine",0.9509309463385912,4
+8085,OCCO,CC(C)=O,CCO,OCc1ccco1,,25.0,25.0,25.0,25.0,,"1,2-Ethanediol|Acetone|Ethanol|Furfuryl alcohol",0.9379740766287088,4
+7632,CC(C)=O,c1ccccc1,CCOCCOCCOCC,CCO,,25.0,25.0,25.0,25.0,,Acetone|Benzene|Diethylene glycol diethyl ether|Ethanol,0.8562093396416036,4
+8927,c1ccccc1,CC(C)CCSCCC(C)C,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,"Benzene|Diisopentyl sulfide|N,N-Dimethylaniline|Tetrachloromethane",1.0190457896798917,4
+5436,CC(C)=O,CCCCOC(C)=O,CCOCC,C[N+](=O)[O-],,25.0,25.0,25.0,25.0,,Acetone|Butyl acetate|Diethyl ether|Nitromethane,0.8688028852360982,4
+5861,c1ccccc1,CC(C)NC(C)C,CCCCCNCCCCC,CCO,,25.0,25.0,25.0,25.0,,Benzene|Diisopropylamine|Dipentylamine|Ethanol,0.8136200595740668,4
+6234,CC(C)CCO,CC(C)=O,O=Cc1ccccc1,CCO,,25.0,25.0,25.0,25.0,,3-Methyl-1-butanol|Acetone|Benzaldehyde|Ethanol,0.859027270320966,4
+6540,CCCCO,SCc1ccccc1,CCOCC,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,1-Butanol|Benzenemethanethiol|Diethyl ether|Tetrachloromethane,0.9757892141674916,4
+8529,OCCCO,CCCCCCCCO,CCCCC(CC)CO,O=Cc1ccccc1,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|1-Octanol|2-Ethyl-1-hexanol|Benzaldehyde",0.9174111037598056,4
+4120,CCCCO,OCc1ccco1,N#CCCCCC#N,c1ccncc1,,25.0,25.0,25.0,25.0,,1-Butanol|Furfuryl alcohol|Hexanedinitrile|Pyridine,0.9524435863138164,4
+8839,CCCCO,CCCCOCCCC,CCOCC,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,1-Butanol|Dibutyl ether|Diethyl ether|Tetrachloromethane,0.8933645237512274,4
+3659,CC(C)=O,CCOCC,CCCCOCCOCCO,c1ccncc1,,25.0,25.0,25.0,25.0,,Acetone|Diethyl ether|Diethylene glycol monobutyl ether|Pyridine,0.8642344250007686,4
+5364,CCCCO,CCOC(=O)c1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,1-Butanol|Ethyl benzoate|Pyridine|Tetrachloromethane,1.0622151748224269,4
+5957,CC(C)CC(=O)CC(C)C,CC(C)=O,ClC(Cl)Cl,CCOP(=O)(OCC)OCC,,25.0,25.0,25.0,25.0,,"2,6-Dimethyl-4-heptanone|Acetone|Trichloromethane|Triethyl phosphate",0.994734354987208,4
+7982,OCCCl,CC(=O)C(C)C,CCCCCNCCCCC,CCCN(CCC)c1ccccc1,,25.0,25.0,25.0,25.0,,"2-Chloroethanol|3-Methyl-2-butanone|Dipentylamine|N,N-Dipropylaniline",0.9103336359062132,4
+7893,CC(=O)CC(C)C,CC(C)=O,c1ccccc1,CCOCC,,25.0,25.0,25.0,25.0,,4-Methyl-2-pentanone|Acetone|Benzene|Diethyl ether,0.80690581982061,4
+6131,CCCC[C@@H](O)CC,CC(C)=O,c1ccccc1,CCOP(=O)(OCC)OCC,,25.0,25.0,25.0,25.0,,"3-Heptanol, (S)-|Acetone|Benzene|Triethyl phosphate",0.8916083542127592,4
+4208,O=Cc1ccccc1,c1ccccc1,CCOC(=O)c1ccccc1,c1ccncc1,,25.0,25.0,25.0,25.0,,Benzaldehyde|Benzene|Ethyl benzoate|Pyridine,0.9996920070533388,4
+5183,SCc1ccccc1,CCO,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,"Benzenemethanethiol|Ethanol|N,N-Dimethylaniline|Tetrachloromethane",1.0525926484856534,4
+4997,CCCCO,SCc1ccccc1,CCOCC,OCc1ccco1,,25.0,25.0,25.0,25.0,,1-Butanol|Benzenemethanethiol|Diethyl ether|Furfuryl alcohol,0.917919668411716,4
+6204,CC(=O)C(C)C,CC(C)=O,CCCCOCCOCCO,CCO,,25.0,25.0,25.0,25.0,,3-Methyl-2-butanone|Acetone|Diethylene glycol monobutyl ether|Ethanol,0.8422498218278459,4
+5544,CC(C)=O,CCCCOCCOCCO,CCCCCNCCCCC,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,Acetone|Diethylene glycol monobutyl ether|Dipentylamine|Trichloromethane,0.9629847014048368,4
+7896,CC(=O)CC(C)C,CC(C)=O,CCCCOC(C)=O,C[N+](=O)[O-],,25.0,25.0,25.0,25.0,,4-Methyl-2-pentanone|Acetone|Butyl acetate|Nitromethane,0.8895276439356492,4
+7319,CCCCO,CC(C)=O,CCO,NC=O,,25.0,25.0,25.0,25.0,,1-Butanol|Acetone|Ethanol|Formamide,0.8780702894754294,4
+3907,CCOc1ccccc1N,c1ccccc1,CCO,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,2-Ethoxyaniline|Benzene|Ethanol|Trichloromethane,1.009976633895535,4
+6556,CCCCO,N#Cc1ccccc1,CCOCC,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"1-Butanol|Benzonitrile|Diethyl ether|N,N-Dimethylaniline",0.8653753461764832,4
+7724,CCCCCCCCO,CC(C)(N)CO,CC(C)=O,CCOCC,,25.0,25.0,25.0,25.0,,1-Octanol|2-Amino-2-methyl-1-propanol|Acetone|Diethyl ether,0.8294774306865156,4
+8112,O=Cc1ccccc1,OCc1ccccc1,CCO,c1ccncc1,,25.0,25.0,25.0,25.0,,Benzaldehyde|Benzyl alcohol|Ethanol|Pyridine,0.96900761940701,4
+6923,OCCCl,CC(=O)C(C)C,CCCCCNCCCCC,O=C/C=C/c1ccccc1,,25.0,25.0,25.0,25.0,,2-Chloroethanol|3-Methyl-2-butanone|Dipentylamine|trans-Cinnamaldehyde,0.94166102758008,4
+4785,CCCCO,O=Cc1ccccc1,CCCCOCCCC,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,1-Butanol|Benzaldehyde|Dibutyl ether|Tetrachloromethane,0.9809044500255628,4
+5340,OCc1ccccc1,CCOCC,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,"Benzyl alcohol|Diethyl ether|N,N-Dimethylaniline|Tetrachloromethane",1.023784313593493,4
+6766,CCCCOC(C)=O,CN(C)c1ccccc1,C[N+](=O)[O-],ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,"Butyl acetate|N,N-Dimethylaniline|Nitromethane|Tetrachloromethane",1.0900074810829783,4
+7934,CCCCCCCCO,CC(C)=O,CCCCOC(C)=O,CC(=O)CC(C)(C)O,,25.0,25.0,25.0,25.0,,1-Octanol|Acetone|Butyl acetate|Diacetone alcohol,0.870684271811935,4
+7549,OCCO,CCO,OCC(O)CO,NCCNCCNCCN,,25.0,25.0,25.0,25.0,,"1,2-Ethanediol|Ethanol|Glycerol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",1.0336176693662702,4
+6482,CC(=O)C(C)C,CC(C)=O,CCOCC,CCCCOCCOCCO,,25.0,25.0,25.0,25.0,,3-Methyl-2-butanone|Acetone|Diethyl ether|Diethylene glycol monobutyl ether,0.8219554236752437,4
+9462,CC(C)=O,CCCCOCCOCCOCCCC,CCO,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,Acetone|Diethylene glycol dibutyl ether|Ethanol|Trichloromethane,0.9422710207854214,4
+7457,CCCCO,CC(C)CS,CCO,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,1-Butanol|2-Methyl-1-propanethiol|Ethanol|Tetrachloromethane,0.9410199167088183,4
+4987,CC(C)=O,c1ccccc1,CCCCOCCOCCOCCCC,CCO,,25.0,25.0,25.0,25.0,,Acetone|Benzene|Diethylene glycol dibutyl ether|Ethanol,0.8481870132189421,4
+3820,CC(C)=O,CSSC,CCO,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"Acetone|Dimethyl disulfide|Ethanol|N,N-Dimethylaniline",0.901523270623009,4
+4865,CCCCO,CCO,NC=O,c1ccncc1,,25.0,25.0,25.0,25.0,,1-Butanol|Ethanol|Formamide|Pyridine,0.9236116335262596,4
+4911,CC(C)CCO,CCO,OCc1ccco1,c1ccncc1,,25.0,25.0,25.0,25.0,,3-Methyl-1-butanol|Ethanol|Furfuryl alcohol|Pyridine,0.9198157847958248,4
+6745,CCCC[C@@H](O)CC,CC(C)=O,c1ccccc1,CCCCCNCCCCC,,25.0,25.0,25.0,25.0,,"3-Heptanol, (S)-|Acetone|Benzene|Dipentylamine",0.827338316738881,4
+8334,CCCCO,CC(C)=O,CCOCC,CSSC,,25.0,25.0,25.0,25.0,,1-Butanol|Acetone|Diethyl ether|Dimethyl disulfide,0.8459616494499503,4
+6338,OCCO,OCCCO,CC(C)=O,OCc1ccco1,,25.0,25.0,25.0,25.0,,"1,2-Ethanediol|1,3-Propanediol|Acetone|Furfuryl alcohol",1.0050115952085752,4
+5165,c1ccccc1,CCCCOC(=O)OCCCC,CCCCCNCCCCC,CCO,,25.0,25.0,25.0,25.0,,Benzene|Dibutyl carbonate|Dipentylamine|Ethanol,0.8463114035690132,4
+3975,OCCCO,CC(=O)CC(C)(C)O,CCO,OCc1ccco1,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|Diacetone alcohol|Ethanol|Furfuryl alcohol",0.9760328907113854,4
+9012,OCCCO,CCCCCCCCO,OCc1ccco1,c1ccncc1,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|1-Octanol|Furfuryl alcohol|Pyridine",0.982627871500131,4
+4538,CC(=O)CC(C)C,O=Cc1ccccc1,CCCCOC(C)=O,c1ccncc1,,25.0,25.0,25.0,25.0,,4-Methyl-2-pentanone|Benzaldehyde|Butyl acetate|Pyridine,0.9391621572616023,4
+7141,CC(C)=O,OCc1ccccc1,CCCCOC(C)=O,C[N+](=O)[O-],,25.0,25.0,25.0,25.0,,Acetone|Benzyl alcohol|Butyl acetate|Nitromethane,0.945306102031078,4
+8010,OCCCO,CCCC[C@@H](O)CC,CC(C)=O,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,"1,3-Propanediol|3-Heptanol, (S)-|Acetone|Trichloromethane",0.9830938812003736,4
+3701,CC(C)=O,NCCNCCN,NCCNCCNCCN,CCOP(=O)(OCC)OCC,,25.0,25.0,25.0,25.0,,"Acetone|Bis(2-aminoethyl)amine|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine|Triethyl phosphate",1.0022036633480995,4
+4917,CCOCCO,c1ccccc1,CCCCCC#N,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,2-Ethoxyethanol|Benzene|Hexanenitrile|Trichloromethane,0.972909713177118,4
+4982,CC(=O)CC(C)C,O=Cc1ccccc1,CCOCC,CCO,,25.0,25.0,25.0,25.0,,4-Methyl-2-pentanone|Benzaldehyde|Diethyl ether|Ethanol,0.8309257950116056,4
+6500,CC(C)CC(=O)CC(C)C,c1ccccc1,CCCCCNCCCCC,CCOP(=O)(OCC)OCC,,25.0,25.0,25.0,25.0,,"2,6-Dimethyl-4-heptanone|Benzene|Dipentylamine|Triethyl phosphate",0.8856489092039779,4
+5363,CC(=O)CC(C)(C)O,OCc1ccco1,CN(C)c1ccccc1,c1ccncc1,,25.0,25.0,25.0,25.0,,"Diacetone alcohol|Furfuryl alcohol|N,N-Dimethylaniline|Pyridine",1.0151869620737224,4
+6363,CC(C)=O,CCO,CCOC(=O)c1ccccc1,OCc1ccco1,,25.0,25.0,25.0,25.0,,Acetone|Ethanol|Ethyl benzoate|Furfuryl alcohol,0.9378363734445492,4
+5218,OCCCl,CC(C)=O,CC(O)COC(C)CO,NCCNCCNCCN,,25.0,25.0,25.0,25.0,,"2-Chloroethanol|Acetone|Dipropylene glycol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",1.018677334949647,4
+8859,CCCCCCCCO,CC(C)CCO,CCCCOC(C)=O,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,1-Octanol|3-Methyl-1-butanol|Butyl acetate|Tetrachloromethane,0.9693089442509862,4
+4183,c1ccccc1,CCOCC,OCc1ccco1,ClC(Cl)(Cl)Cl,,25.0,25.0,25.0,25.0,,Benzene|Diethyl ether|Furfuryl alcohol|Tetrachloromethane,1.0193851598483026,4
+9483,OCCO,CCCC[C@@H](O)CC,CCO,NCCNCCNCCN,,25.0,25.0,25.0,25.0,,"1,2-Ethanediol|3-Heptanol, (S)-|Ethanol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.9339831569884178,4
+8172,CC(C)CCO,O=Cc1ccccc1,CCO,NC=O,,25.0,25.0,25.0,25.0,,3-Methyl-1-butanol|Benzaldehyde|Ethanol|Formamide,0.9346001554192503,4
+6596,CC(C)CS,CC(C)=O,CCOCC,CN(C)c1ccccc1,,25.0,25.0,25.0,25.0,,"2-Methyl-1-propanethiol|Acetone|Diethyl ether|N,N-Dimethylaniline",0.8386353785252141,4
+4555,OCCO,OCCCO,OCCNCCO,OCC(O)CO,,25.0,25.0,25.0,25.0,,"1,2-Ethanediol|1,3-Propanediol|Diethanolamine|Glycerol",1.1037691664613838,4
+5699,OCC(O)CCl,CC(=O)C(C)C,CC(C)=O,CCOCC,,25.0,25.0,25.0,25.0,,"3-Chloro-1,2-propanediol|3-Methyl-2-butanone|Acetone|Diethyl ether",0.8708455971412741,4
+5361,O=Cc1ccccc1,CCCCOC(C)=O,CCCCOCCCC,OCc1ccco1,,25.0,25.0,25.0,25.0,,Benzaldehyde|Butyl acetate|Dibutyl ether|Furfuryl alcohol,0.9507141593150444,4
+8482,OCCCl,CCC(CC)C(=O)O,CC(=O)C(C)C,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,2-Chloroethanol|2-Ethylbutanoic acid|3-Methyl-2-butanone|Trichloromethane,1.071976242186526,4
+3610,CCCCCCCCCCCCCCO,OCCCl,ClC(Cl)Cl,CCOP(=O)(OCC)OCC,,25.0,25.0,25.0,25.0,,1-Tetradecanol|2-Chloroethanol|Trichloromethane|Triethyl phosphate,1.1012055053056429,4
+7471,OCC(O)CCl,CC(C)=O,CCOCC,CCO,,25.0,25.0,25.0,25.0,,"3-Chloro-1,2-propanediol|Acetone|Diethyl ether|Ethanol",0.8714460954341575,4
+4521,c1ccccc1,CCOCCOCCOCC,CCCCCNCCCCC,ClC(Cl)Cl,,25.0,25.0,25.0,25.0,,Benzene|Diethylene glycol diethyl ether|Dipentylamine|Trichloromethane,0.9698587747005156,4
+4101,CC(C)CCO,CC(C)=O,CCCCOC(C)=O,OCc1ccco1,,25.0,25.0,25.0,25.0,,3-Methyl-1-butanol|Acetone|Butyl acetate|Furfuryl alcohol,0.901881129356985,4
+17550,OCCO,CCCCO,CC(C)(N)CO,NC=O,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1-Butanol|2-Amino-2-methyl-1-propanol|Formamide|Pyridine",0.9962989863958376,5
+13423,CC(C)(N)CO,CC(C)=O,c1ccccc1,CCOCC,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,2-Amino-2-methyl-1-propanol|Acetone|Benzene|Diethyl ether|Furfuryl alcohol,0.8979103291029338,5
+17091,OCCCl,CC(C)=O,c1ccccc1,CCCCCCOCCCCCC,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,2-Chloroethanol|Acetone|Benzene|Dihexyl ether|Trichloromethane,0.9789917278037752,5
+13454,CCOCCO,CC(C)=O,c1ccccc1,CCCCCCOCCCCCC,CCO,20.0,20.0,20.0,20.0,20.0,2-Ethoxyethanol|Acetone|Benzene|Dihexyl ether|Ethanol,0.8422629340488702,5
+11186,CCCCCCCCO,CC(C)=O,CCO,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Octanol|Acetone|Ethanol|Furfuryl alcohol|Pyridine,0.8927623285943563,5
+11769,CCCCO,CC(=O)CC(C)C,CC(C)=O,CCO,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|4-Methyl-2-pentanone|Acetone|Ethanol|N,N-Dimethylaniline",0.8328617919199904,5
+14174,O=Cc1ccccc1,OCc1ccccc1,CCOCC,CCO,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,Benzaldehyde|Benzyl alcohol|Diethyl ether|Ethanol|Nitromethane,0.9220993104818636,5
+14116,CC(C)=O,O=Cc1ccccc1,OCc1ccccc1,CCCCOC(C)=O,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,Acetone|Benzaldehyde|Benzyl alcohol|Butyl acetate|Furfuryl alcohol,0.981541605726273,5
+17557,CC(C)=O,CCOCC,CC(C)CCSCCC(C)C,CCO,c1ccncc1,20.0,20.0,20.0,20.0,20.0,Acetone|Diethyl ether|Diisopentyl sulfide|Ethanol|Pyridine,0.8270406599149815,5
+17431,O=Cc1ccccc1,CCO,CCOC(=O)c1ccccc1,C[N+](=O)[O-],c1ccncc1,20.0,20.0,20.0,20.0,20.0,Benzaldehyde|Ethanol|Ethyl benzoate|Nitromethane|Pyridine,0.9881416703145908,5
+13805,CC(C)CS,CC(C)=O,CN(C)c1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"2-Methyl-1-propanethiol|Acetone|N,N-Dimethylaniline|Pyridine|Tetrachloromethane",0.999676667928237,5
+10687,CCCCOC(C)=O,CCOCC,CCO,OCc1ccco1,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,Butyl acetate|Diethyl ether|Ethanol|Furfuryl alcohol|Nitromethane,0.9112586330950058,5
+10673,CC(C)CCO,CC(C)=O,O=Cc1ccccc1,CN(C)c1ccccc1,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,"3-Methyl-1-butanol|Acetone|Benzaldehyde|N,N-Dimethylaniline|Nitromethane",0.9405100155079504,5
+11911,CCCCCCCCO,CC(C)=O,OCc1ccccc1,CCCCOC(C)=O,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|Acetone|Benzyl alcohol|Butyl acetate|N,N-Dimethylaniline",0.8978972121677447,5
+10411,CCCCO,CC(=O)CC(C)C,O=Cc1ccccc1,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"1-Butanol|4-Methyl-2-pentanone|Benzaldehyde|N,N-Dimethylaniline|Tetrachloromethane",0.9946798562693856,5
+9814,CCCCO,c1ccc2scnc2c1,CCOCC,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|Benzothiazole|Diethyl ether|N,N-Dimethylaniline|Pyridine",0.9294742454908534,5
+16105,CCCCCCCCO,O=Cc1ccccc1,CCO,OCc1ccco1,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|Benzaldehyde|Ethanol|Furfuryl alcohol|N,N-Dimethylaniline",0.9375772527063564,5
+17615,CC(C)=O,CCOCC,CCOC(=O)c1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Acetone|Diethyl ether|Ethyl benzoate|Pyridine|Tetrachloromethane,0.9758140326961584,5
+11622,CCCCO,CCCCCCCCO,CC(C)=O,OCCNCCO,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|Acetone|Diethanolamine|Furfuryl alcohol,0.919362153487816,5
+11169,CCCCO,CCCCCCCCO,CCCCC(CC)CO,O=Cc1ccccc1,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|1-Octanol|2-Ethyl-1-hexanol|Benzaldehyde|N,N-Dimethylaniline",0.8815924236706195,5
+18772,CCCCO,CCCCCCCCO,c1ccccc1,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"1-Butanol|1-Octanol|Benzene|N,N-Dimethylaniline|Tetrachloromethane",0.958189557722308,5
+12377,CCCCO,CC(=O)CC(C)C,CC(C)=O,C[N+](=O)[O-],c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Butanol|4-Methyl-2-pentanone|Acetone|Nitromethane|Pyridine,0.8898596966937806,5
+16687,CCCCO,CC(C)(N)CO,OCc1ccco1,C[N+](=O)[O-],ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|2-Amino-2-methyl-1-propanol|Furfuryl alcohol|Nitromethane|Tetrachloromethane,1.0786505750543771,5
+11211,CCCCCCCCO,O=Cc1ccccc1,CC(=O)CC(C)(C)O,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Octanol|Benzaldehyde|Diacetone alcohol|Furfuryl alcohol|Pyridine,0.9849177535878224,5
+17932,CC(C)=O,CCOCC,CCCCCNCCCCC,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Acetone|Diethyl ether|Dipentylamine|Ethanol|Trichloromethane,0.8674246935747985,5
+10444,CCCCCCCCO,CC(C)=O,O=Cc1ccccc1,CCOC(=O)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Octanol|Acetone|Benzaldehyde|Ethyl benzoate|Tetrachloromethane,1.0248465391308534,5
+13650,CC(C)CCO,CC(C)=O,CCO,NC=O,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,3-Methyl-1-butanol|Acetone|Ethanol|Formamide|Furfuryl alcohol,0.9203337374314864,5
+13543,OCCCO,CCCCCCCCO,CC(C)=O,CC(=O)CC(C)(C)O,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,"1,3-Propanediol|1-Octanol|Acetone|Diacetone alcohol|Furfuryl alcohol",0.9416665496455942,5
+18861,CCCCC(CC)CO,c1ccccc1,CCO,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"2-Ethyl-1-hexanol|Benzene|Ethanol|N,N-Dimethylaniline|Pyridine",0.8912781787928491,5
+12345,CC(C)CCO,O=Cc1ccccc1,c1ccccc1,CCO,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,3-Methyl-1-butanol|Benzaldehyde|Benzene|Ethanol|Tetrachloromethane,0.9787428398518568,5
+15328,c1ccccc1,CCO,CCCN(CCC)c1ccccc1,ClC(Cl)Cl,CCOP(=O)(OCC)OCC,20.0,20.0,20.0,20.0,20.0,"Benzene|Ethanol|N,N-Dipropylaniline|Trichloromethane|Triethyl phosphate",0.99429150718232,5
+17920,CCCCCCCCO,CC(=O)CC(C)C,CC(C)=O,c1ccccc1,CCCCOC(C)=O,20.0,20.0,20.0,20.0,20.0,1-Octanol|4-Methyl-2-pentanone|Acetone|Benzene|Butyl acetate,0.8493532072249416,5
+11710,CCCCOC(C)=O,OCc1ccco1,CN(C)c1ccccc1,C[N+](=O)[O-],c1ccncc1,20.0,20.0,20.0,20.0,20.0,"Butyl acetate|Furfuryl alcohol|N,N-Dimethylaniline|Nitromethane|Pyridine",1.0131378497300607,5
+16884,CCCCCCCCO,CC(C)CCO,CCO,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Octanol|3-Methyl-1-butanol|Ethanol|Furfuryl alcohol|Pyridine,0.8979809819515718,5
+16013,CCCCCCCCO,CC(=O)CC(C)(C)O,CCOCC,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|Diacetone alcohol|Diethyl ether|N,N-Dimethylaniline|Pyridine",0.886542014377439,5
+17522,CC(C)=O,c1ccccc1,CC(O)COC(C)CO,CCO,NCCNCCNCCN,20.0,20.0,20.0,20.0,20.0,"Acetone|Benzene|Dipropylene glycol|Ethanol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.9170797867782862,5
+10551,CCCCCCCCCCCCCCO,CCOCCO,CC(=O)C(C)C,c1ccccc1,CCCCCNCCCCC,20.0,20.0,20.0,20.0,20.0,1-Tetradecanol|2-Ethoxyethanol|3-Methyl-2-butanone|Benzene|Dipentylamine,0.8471300041553443,5
+10946,OCCO,OCCCO,CCCCO,CC(C)CCO,NC=O,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1,3-Propanediol|1-Butanol|3-Methyl-1-butanol|Formamide",0.9572149645303404,5
+16320,CC(=O)CC(C)C,O=Cc1ccccc1,CCOCC,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"4-Methyl-2-pentanone|Benzaldehyde|Diethyl ether|N,N-Dimethylaniline|Tetrachloromethane",0.9742730571257712,5
+12009,CCCCO,CCCCCCCCO,CC(C)=O,CCO,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|Acetone|Ethanol|Pyridine,0.8354199188753677,5
+14976,CC(C)=O,O=Cc1ccccc1,CCO,OCc1ccco1,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"Acetone|Benzaldehyde|Ethanol|Furfuryl alcohol|N,N-Dimethylaniline",0.9460559746677972,5
+14835,OCCCO,CCCCCCCCO,CC(C)(N)CO,O=Cc1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1,3-Propanediol|1-Octanol|2-Amino-2-methyl-1-propanol|Benzaldehyde|Pyridine",0.9714120412041576,5
+12929,CC(C)=O,c1ccccc1,CCOCC,CCO,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,Acetone|Benzene|Diethyl ether|Ethanol|Furfuryl alcohol,0.8597129814809001,5
+14007,CCCCO,CC(C)(N)CO,O=Cc1ccccc1,CCO,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,1-Butanol|2-Amino-2-methyl-1-propanol|Benzaldehyde|Ethanol|Nitromethane,0.933213704857955,5
+16692,CC(C)=O,O=Cc1ccccc1,CCCCOC(C)=O,CCOC(=O)c1ccccc1,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,Acetone|Benzaldehyde|Butyl acetate|Ethyl benzoate|Furfuryl alcohol,0.9855021223367512,5
+15101,CCCCO,CC(C)CCO,c1ccccc1,CCO,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Butanol|3-Methyl-1-butanol|Benzene|Ethanol|Furfuryl alcohol,0.8727540671072154,5
+17436,CCCCO,CCCCCCCCO,CCCCC(CC)CO,O=Cc1ccccc1,CCCCOC(C)=O,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|2-Ethyl-1-hexanol|Benzaldehyde|Butyl acetate,0.8706626604084171,5
+18405,OCCO,OCCCO,CCO,NC=O,OCC(O)CO,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1,3-Propanediol|Ethanol|Formamide|Glycerol",1.0405953781488146,5
+16157,CCCCO,c1ccccc1,OCc1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|Benzene|Benzyl alcohol|Pyridine|Tetrachloromethane,1.0215978944052988,5
+15167,CCCCCCCCO,CC(C)=O,O=Cc1ccccc1,CCCCOCCCC,CCO,20.0,20.0,20.0,20.0,20.0,1-Octanol|Acetone|Benzaldehyde|Dibutyl ether|Ethanol,0.8439560438464764,5
+14165,CC(C)(N)CO,O=Cc1ccccc1,CCO,NC=O,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,2-Amino-2-methyl-1-propanol|Benzaldehyde|Ethanol|Formamide|Furfuryl alcohol,1.0119234610699583,5
+18724,CCCCO,CCCCCCCCO,CCCCC(CC)CO,CC(C)=O,CCCCOC(C)=O,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|2-Ethyl-1-hexanol|Acetone|Butyl acetate,0.829561952498751,5
+16802,CCOCC,CCOCCOCCO,CCCCCNCCCCC,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Diethyl ether|Diethylene glycol monoethyl ether|Dipentylamine|Ethanol|Trichloromethane,0.9072926865272648,5
+12603,OCCCl,CC(=O)C(C)C,c1ccccc1,CCCCCNCCCCC,CCCCCCCOC(C)=O,20.0,20.0,20.0,20.0,20.0,2-Chloroethanol|3-Methyl-2-butanone|Benzene|Dipentylamine|Heptyl acetate,0.9020601327580358,5
+12764,CCCCO,OCCNCCO,CCO,NC=O,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Butanol|Diethanolamine|Ethanol|Formamide|Pyridine,0.9514142564725812,5
+10652,CC(C)CCO,CC(C)=O,O=Cc1ccccc1,CCCCOC(C)=O,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,3-Methyl-1-butanol|Acetone|Benzaldehyde|Butyl acetate|Nitromethane,0.9256472908874648,5
+16287,CCCCC(CC)CO,CC(C)=O,O=Cc1ccccc1,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,2-Ethyl-1-hexanol|Acetone|Benzaldehyde|Furfuryl alcohol|Pyridine,0.9609642240280772,5
+16417,OCCO,OCCCO,OCc1ccccc1,NC=O,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1,3-Propanediol|Benzyl alcohol|Formamide|Furfuryl alcohol",1.0890248889382013,5
+12095,SCc1ccccc1,CCOCC,CCO,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,Benzenemethanethiol|Diethyl ether|Ethanol|Furfuryl alcohol|Pyridine,0.9313410772689416,5
+11933,CC(C)CS,CC(C)=O,CCO,OCc1ccco1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,2-Methyl-1-propanethiol|Acetone|Ethanol|Furfuryl alcohol|Tetrachloromethane,0.9726546762810812,5
+14194,CCOCCO,CC(=O)C(C)C,CC(C)=O,CCCCOP(=O)(OCCCC)OCCCC,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,2-Ethoxyethanol|3-Methyl-2-butanone|Acetone|Tributyl phosphate|Trichloromethane,0.9581706152533332,5
+12031,CCCCO,c1ccccc1,N#Cc1ccccc1,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Butanol|Benzene|Benzonitrile|Furfuryl alcohol|Pyridine,0.9603670966200604,5
+10600,CC(C)=O,c1ccccc1,CCOCC,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,Acetone|Benzene|Diethyl ether|Furfuryl alcohol|Pyridine,0.904318339746792,5
+10517,CCCCO,CC(C)(N)CO,CCOCC,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|2-Amino-2-methyl-1-propanol|Diethyl ether|Pyridine|Tetrachloromethane,0.9576904045781696,5
+17846,CC(C)CC(=O)CC(C)C,OCCCl,CC(=O)C(C)C,CCCCCNCCCCC,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"2,6-Dimethyl-4-heptanone|2-Chloroethanol|3-Methyl-2-butanone|Dipentylamine|Trichloromethane",0.9600003165014804,5
+13295,CCOCC,COCCOCCO,CCCCCNCCCCC,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Diethyl ether|Diethylene glycol monomethyl ether|Dipentylamine|Ethanol|Trichloromethane,0.8998995866811991,5
+14160,CCCCC(CC)CO,CCCCOC(C)=O,CCO,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"2-Ethyl-1-hexanol|Butyl acetate|Ethanol|N,N-Dimethylaniline|Tetrachloromethane",0.9506270207062358,5
+19098,CCCCO,CCCCCCCCO,O=Cc1ccccc1,CC(=O)CC(C)(C)O,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|Benzaldehyde|Diacetone alcohol|Furfuryl alcohol,0.9378043537584964,5
+12799,CCCCO,CC(C)=O,O=Cc1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|Acetone|Benzaldehyde|Pyridine|Tetrachloromethane,1.0003175113219764,5
+18957,CC(C)(N)CO,CCOCC,CCO,OCc1ccco1,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"2-Amino-2-methyl-1-propanol|Diethyl ether|Ethanol|Furfuryl alcohol|N,N-Dimethylaniline",0.90669563944695,5
+14356,O=Cc1ccccc1,CCOC(=O)c1ccccc1,OCc1ccco1,C[N+](=O)[O-],c1ccncc1,20.0,20.0,20.0,20.0,20.0,Benzaldehyde|Ethyl benzoate|Furfuryl alcohol|Nitromethane|Pyridine,1.066817981704492,5
+16677,CCCCCCCCO,CCCCC(CC)CO,CC(C)=O,CCO,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Octanol|2-Ethyl-1-hexanol|Acetone|Ethanol|Pyridine,0.8445740394285184,5
+11134,CC(C)=O,OCc1ccco1,CN(C)c1ccccc1,C[N+](=O)[O-],c1ccncc1,20.0,20.0,20.0,20.0,20.0,"Acetone|Furfuryl alcohol|N,N-Dimethylaniline|Nitromethane|Pyridine",0.9940502799252914,5
+15796,CCCCO,CC(=O)CC(C)C,CC(C)=O,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|4-Methyl-2-pentanone|Acetone|Pyridine|Tetrachloromethane,0.943397025734966,5
+12924,O=Cc1ccccc1,OCc1ccccc1,CCCCOC(C)=O,CCOCC,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"Benzaldehyde|Benzyl alcohol|Butyl acetate|Diethyl ether|N,N-Dimethylaniline",0.9297035184316634,5
+15870,CCOCCO,CC(=O)C(C)C,c1ccccc1,CC(C)NC(C)C,CCCCCNCCCCC,20.0,20.0,20.0,20.0,20.0,2-Ethoxyethanol|3-Methyl-2-butanone|Benzene|Diisopropylamine|Dipentylamine,0.835314482390923,5
+13736,CCCCO,O=Cc1ccccc1,CCOCC,CCO,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|Benzaldehyde|Diethyl ether|Ethanol|N,N-Dimethylaniline",0.8545788532057672,5
+13293,CC(C)CC(=O)CC(C)C,CC(C)=O,CCO,ClC(Cl)Cl,CCOP(=O)(OCC)OCC,20.0,20.0,20.0,20.0,20.0,"2,6-Dimethyl-4-heptanone|Acetone|Ethanol|Trichloromethane|Triethyl phosphate",0.945909866500238,5
+15334,CCCCCCCCO,CC(C)(N)CO,CC(C)=O,CCCCOC(C)=O,CCOCC,20.0,20.0,20.0,20.0,20.0,1-Octanol|2-Amino-2-methyl-1-propanol|Acetone|Butyl acetate|Diethyl ether,0.8372754840394631,5
+18367,CCO,CCCCCC#N,NCCNCCNCCN,ClC(Cl)Cl,CCOP(=O)(OCC)OCC,20.0,20.0,20.0,20.0,20.0,"Ethanol|Hexanenitrile|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine|Trichloromethane|Triethyl phosphate",0.9963721575985812,5
+19221,OCCCl,CC(=O)C(C)C,c1ccccc1,CC(=O)OCCC(C)C,CCOP(=O)(OCC)OCC,20.0,20.0,20.0,20.0,20.0,2-Chloroethanol|3-Methyl-2-butanone|Benzene|Isopentyl acetate|Triethyl phosphate,0.9604564780758252,5
+13408,CCCCC(CC)CO,O=Cc1ccccc1,c1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,2-Ethyl-1-hexanol|Benzaldehyde|Benzene|Pyridine|Tetrachloromethane,1.0280638591668152,5
+13024,CC(C)=O,O=Cc1ccccc1,CCOCC,CCO,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,Acetone|Benzaldehyde|Diethyl ether|Ethanol|Nitromethane,0.8817394269018013,5
+13401,CC(C)=O,O=Cc1ccccc1,OCc1ccccc1,CCOCC,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Acetone|Benzaldehyde|Benzyl alcohol|Diethyl ether|Tetrachloromethane,0.9933969255430264,5
+17234,CCCCO,CC(C)(N)CO,CCCCOC(C)=O,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"1-Butanol|2-Amino-2-methyl-1-propanol|Butyl acetate|N,N-Dimethylaniline|Tetrachloromethane",1.001994420807272,5
+12987,O=Cc1ccccc1,CCOCC,CCOC(=O)c1ccccc1,CN(C)c1ccccc1,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,"Benzaldehyde|Diethyl ether|Ethyl benzoate|N,N-Dimethylaniline|Nitromethane",0.97001941182188,5
+18129,OCCO,OCCCO,NC=O,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1,3-Propanediol|Formamide|Furfuryl alcohol|Pyridine",1.0826466260535264,5
+18760,CCCCO,CCCCCCCCO,CC(C)(N)CO,CC(C)=O,CCO,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|2-Amino-2-methyl-1-propanol|Acetone|Ethanol,0.8321400537175963,5
+15840,CC(C)=O,c1ccccc1,CCO,CCSC#N,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,Acetone|Benzene|Ethanol|Ethyl thiocyanate|Furfuryl alcohol,0.9112770970283164,5
+17706,CC(C)CC(=O)CC(C)C,OCCCl,CC(C)=O,c1ccccc1,NCCNCCNCCN,20.0,20.0,20.0,20.0,20.0,"2,6-Dimethyl-4-heptanone|2-Chloroethanol|Acetone|Benzene|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.9516724856539897,5
+16475,CC(C)CCO,CC(C)=O,O=Cc1ccccc1,CCOCC,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"3-Methyl-1-butanol|Acetone|Benzaldehyde|Diethyl ether|N,N-Dimethylaniline",0.8654972778883575,5
+11586,CC(C)=O,CCOC(=O)c1ccccc1,OCc1ccco1,C[N+](=O)[O-],ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Acetone|Ethyl benzoate|Furfuryl alcohol|Nitromethane|Tetrachloromethane,1.107885435704272,5
+11613,OCCO,OCCCO,CCCCO,CCO,OCC(O)CO,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1,3-Propanediol|1-Butanol|Ethanol|Glycerol",0.9603406678396476,5
+12454,CCCCCCCCO,CC(C)=O,CC(=O)CC(C)(C)O,CCOCC,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|Acetone|Diacetone alcohol|Diethyl ether|N,N-Dimethylaniline",0.8483663639254815,5
+18342,OCCO,CCCCO,CCCCCCCCO,CC(C)=O,CCO,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1-Butanol|1-Octanol|Acetone|Ethanol",0.8512619306608531,5
+14826,OCCO,OCCCO,CC(C)=O,OCc1ccccc1,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1,3-Propanediol|Acetone|Benzyl alcohol|Furfuryl alcohol",1.014333456782344,5
+19095,CCCCO,CC(C)CCO,CC(C)=O,CCCCOC(C)=O,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|3-Methyl-1-butanol|Acetone|Butyl acetate|Tetrachloromethane,0.9146471898804208,5
+10483,c1ccccc1,CCOCC,CN(C)c1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"Benzene|Diethyl ether|N,N-Dimethylaniline|Pyridine|Tetrachloromethane",0.9760438003817437,5
+17274,CCCCO,CC(C)CS,CCOCC,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|2-Methyl-1-propanethiol|Diethyl ether|Pyridine|Tetrachloromethane,0.9414451221062844,5
+13330,CCCCCCCCCCCCCCO,CC(=O)C(C)C,CC(C)=O,CCCCCNCCCCC,CCO,20.0,20.0,20.0,20.0,20.0,1-Tetradecanol|3-Methyl-2-butanone|Acetone|Dipentylamine|Ethanol,0.8020952165086986,5
+12420,O=Cc1ccccc1,CCOCC,CN(C)c1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"Benzaldehyde|Diethyl ether|N,N-Dimethylaniline|Pyridine|Tetrachloromethane",1.0159153220143085,5
+12606,CCCCCCCCO,CCCCC(CC)CO,CC(C)=O,CCCCOC(C)=O,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|2-Ethyl-1-hexanol|Acetone|Butyl acetate|N,N-Dimethylaniline",0.854385983541417,5
+10185,CC(=O)CC(C)C,c1ccccc1,CCO,OCc1ccco1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,4-Methyl-2-pentanone|Benzene|Ethanol|Furfuryl alcohol|Tetrachloromethane,0.9907162750514652,5
+10826,O=Cc1ccccc1,CCCCOC(C)=O,CCCCOCCCC,OCc1ccco1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Benzaldehyde|Butyl acetate|Dibutyl ether|Furfuryl alcohol|Tetrachloromethane,1.0431257888777488,5
+10275,CC(C)CC(=O)CC(C)CC(C)C,CC(=O)C(C)C,CC(C)=O,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"2,6,8-Trimethyl-4-nonanone|3-Methyl-2-butanone|Acetone|Ethanol|Trichloromethane",0.8996250824984179,5
+16071,CCCCCCCCO,CC(C)(N)CO,CC(C)=O,CCO,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|2-Amino-2-methyl-1-propanol|Acetone|Ethanol|N,N-Dimethylaniline",0.8691597927297484,5
+13683,SCc1ccccc1,CCO,OCc1ccco1,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"Benzenemethanethiol|Ethanol|Furfuryl alcohol|N,N-Dimethylaniline|Pyridine",0.977643734390414,5
+10256,CC(C)=O,O=Cc1ccccc1,CCCCOC(C)=O,CCO,c1ccncc1,20.0,20.0,20.0,20.0,20.0,Acetone|Benzaldehyde|Butyl acetate|Ethanol|Pyridine,0.9052829181910628,5
+12375,CCCCCCCCO,CC(=O)CC(C)C,c1ccccc1,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"1-Octanol|4-Methyl-2-pentanone|Benzene|N,N-Dimethylaniline|Tetrachloromethane",0.9655273537042,5
+18770,c1ccccc1,CCOCC,CC(O)COC(C)CO,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Benzene|Diethyl ether|Dipropylene glycol|Ethanol|Trichloromethane,0.9335012595979686,5
+14309,CCCCCCCCO,CCCCC(CC)CO,CCCCOC(C)=O,CCO,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Octanol|2-Ethyl-1-hexanol|Butyl acetate|Ethanol|Furfuryl alcohol,0.8826518760688502,5
+11354,CCCCO,CCOCC,CCO,CCCN(CCC)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"1-Butanol|Diethyl ether|Ethanol|N,N-Dipropylaniline|Tetrachloromethane",0.9053923682856332,5
+18508,CC(C)CCC(=O)O,CC(C)=O,CCCCCNCCCCC,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,4-Methylpentanoic acid|Acetone|Dipentylamine|Ethanol|Trichloromethane,0.9209606590236664,5
+9920,CCOCCO,CC(=O)C(C)C,CC(C)NC(C)C,CCCCCNCCCCC,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,2-Ethoxyethanol|3-Methyl-2-butanone|Diisopropylamine|Dipentylamine|Trichloromethane,0.9067300630509848,5
+11474,O=Cc1ccccc1,OCc1ccccc1,CCOCC,OCc1ccco1,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"Benzaldehyde|Benzyl alcohol|Diethyl ether|Furfuryl alcohol|N,N-Dimethylaniline",0.968303248862556,5
+15098,OCCCl,CCCC[C@@H](O)CC,CC(C)=O,c1ccccc1,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"2-Chloroethanol|3-Heptanol, (S)-|Acetone|Benzene|Trichloromethane",0.989343720971771,5
+16592,CC(C)=O,c1ccccc1,CCOCC,CC(O)COC(C)CO,NCCNCCNCCN,20.0,20.0,20.0,20.0,20.0,"Acetone|Benzene|Diethyl ether|Dipropylene glycol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.8983136853846679,5
+17902,CCCCO,CCCCC(CC)CO,CCCCOC(C)=O,CCOCC,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|2-Ethyl-1-hexanol|Butyl acetate|Diethyl ether|Tetrachloromethane,0.910729426871509,5
+12398,CC(C)=O,CCSC#N,OCc1ccco1,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"Acetone|Ethyl thiocyanate|Furfuryl alcohol|N,N-Dimethylaniline|Tetrachloromethane",1.0512446081691185,5
+16754,CC(=O)C(C)C,CC(C)CCC(=O)O,c1ccccc1,ClC(Cl)Cl,CCOP(=O)(OCC)OCC,20.0,20.0,20.0,20.0,20.0,3-Methyl-2-butanone|4-Methylpentanoic acid|Benzene|Trichloromethane|Triethyl phosphate,1.0099470619402116,5
+16968,OCCO,CCCCC(CC)CO,CC(C)=O,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|2-Ethyl-1-hexanol|Acetone|Furfuryl alcohol|Pyridine",0.9580362072857972,5
+15673,CC(C)=O,CCOCC,COCCOCCO,CCCCCNCCCCC,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Acetone|Diethyl ether|Diethylene glycol monomethyl ether|Dipentylamine|Trichloromethane,0.9159398151727676,5
+13610,CCCCO,O=Cc1ccccc1,c1ccccc1,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|Benzaldehyde|Benzene|N,N-Dimethylaniline|Pyridine",0.9391206138622432,5
+16408,CC(C)=O,CCCCOC(C)=O,CC(=O)CC(C)(C)O,CCO,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,Acetone|Butyl acetate|Diacetone alcohol|Ethanol|Furfuryl alcohol,0.9183704797434068,5
+15604,CCCCO,CCCCCCCCO,c1ccccc1,OCc1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|Benzene|Benzyl alcohol|Pyridine,0.9081909965390832,5
+17163,c1ccccc1,CCOCC,CC(O)COC(C)CO,CCO,NCCNCCNCCN,20.0,20.0,20.0,20.0,20.0,"Benzene|Diethyl ether|Dipropylene glycol|Ethanol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.8868879537105405,5
+12021,CCOc1ccccc1N,c1ccccc1,CCO,NCCNCCNCCN,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"2-Ethoxyaniline|Benzene|Ethanol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine|Trichloromethane",1.0283981357084269,5
+15524,CCCCO,CCCCCCCCO,CCCCOC(C)=O,CCO,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|Butyl acetate|Ethanol|Tetrachloromethane,0.9282860247284376,5
+11033,CCOCCO,CC(C)=O,c1ccccc1,CCCCCNCCCCC,CCCCOP(=O)(OCCCC)OCCCC,20.0,20.0,20.0,20.0,20.0,2-Ethoxyethanol|Acetone|Benzene|Dipentylamine|Tributyl phosphate,0.8743854782450613,5
+11570,CCCCO,CC(=O)CC(C)(C)O,CCO,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|Diacetone alcohol|Ethanol|N,N-Dimethylaniline|Pyridine",0.9077796965382484,5
+17547,CCCCO,CCCCOCCCC,CCOCC,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"1-Butanol|Dibutyl ether|Diethyl ether|N,N-Dimethylaniline|Tetrachloromethane",0.9040358503759386,5
+19170,OCCO,OCCNCCO,NC=O,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|Diethanolamine|Formamide|Furfuryl alcohol|Pyridine",1.0912141049757245,5
+12607,CC(C)CCO,O=Cc1ccccc1,c1ccccc1,CCOCC,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,3-Methyl-1-butanol|Benzaldehyde|Benzene|Diethyl ether|Furfuryl alcohol,0.9084828544606864,5
+10531,CCCCO,CC(=O)CC(C)C,O=Cc1ccccc1,CCOCC,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,1-Butanol|4-Methyl-2-pentanone|Benzaldehyde|Diethyl ether|Nitromethane,0.8858695734750682,5
+16630,CCCCO,c1ccccc1,CCCCOCCCC,OCc1ccco1,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|Benzene|Dibutyl ether|Furfuryl alcohol|N,N-Dimethylaniline",0.902303409255893,5
+10511,CCCCC(CC)CO,CC(C)=O,c1ccccc1,CCOCC,CCO,20.0,20.0,20.0,20.0,20.0,2-Ethyl-1-hexanol|Acetone|Benzene|Diethyl ether|Ethanol,0.8048495312079632,5
+11901,CC(C)=O,O=Cc1ccccc1,CC(=O)CC(C)(C)O,CCOCC,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,Acetone|Benzaldehyde|Diacetone alcohol|Diethyl ether|Furfuryl alcohol,0.9273113120690556,5
+16778,OCCCO,CCCCO,O=Cc1ccccc1,CCO,NC=O,20.0,20.0,20.0,20.0,20.0,"1,3-Propanediol|1-Butanol|Benzaldehyde|Ethanol|Formamide",0.954877141251515,5
+10078,CCCCCCCCO,CC(=O)CC(C)C,CCCCOC(C)=O,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|4-Methyl-2-pentanone|Butyl acetate|N,N-Dimethylaniline|Pyridine",0.8947600442424205,5
+18616,CC(=O)C(C)C,CC(C)=O,c1ccccc1,CCCCOCCOCCO,CCCCCNCCCCC,20.0,20.0,20.0,20.0,20.0,3-Methyl-2-butanone|Acetone|Benzene|Diethylene glycol monobutyl ether|Dipentylamine,0.8573395245623736,5
+18558,CC(C)=O,c1ccccc1,CCO,CCCCOP(=O)(OCCCC)OCCCC,CCOP(=O)(OCC)OCC,20.0,20.0,20.0,20.0,20.0,Acetone|Benzene|Ethanol|Tributyl phosphate|Triethyl phosphate,0.8990051982813957,5
+18889,OCCO,CCCCO,NC=O,OCc1ccco1,OCC(O)CO,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1-Butanol|Formamide|Furfuryl alcohol|Glycerol",1.057960722707096,5
+18155,CC(C)CS,CC(C)=O,CCO,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,2-Methyl-1-propanethiol|Acetone|Ethanol|Furfuryl alcohol|Pyridine,0.9103558395189708,5
+12391,CC(=O)CC(C)(C)O,CCO,OCc1ccco1,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"Diacetone alcohol|Ethanol|Furfuryl alcohol|N,N-Dimethylaniline|Pyridine",0.9679604183386452,5
+15559,CCCCCCCCO,O=Cc1ccccc1,CCCCOCCCC,CCO,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Octanol|Benzaldehyde|Dibutyl ether|Ethanol|Tetrachloromethane,0.9478484992443332,5
+18711,CC(C)CCC(=O)O,CC(C)=O,c1ccccc1,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,4-Methylpentanoic acid|Acetone|Benzene|Ethanol|Trichloromethane,0.9464422652064742,5
+15616,OCCCl,CC(C)=O,CCOCC,CCCCCNCCCCC,CCCN(CCC)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"2-Chloroethanol|Acetone|Diethyl ether|Dipentylamine|N,N-Dipropylaniline",0.8652763626506652,5
+10559,OCCO,OCCCO,CC(C)(N)CO,CC(C)=O,CCO,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1,3-Propanediol|2-Amino-2-methyl-1-propanol|Acetone|Ethanol",0.9360558557623304,5
+10177,CC(C)=O,c1ccccc1,CCSC#N,OCc1ccco1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Acetone|Benzene|Ethyl thiocyanate|Furfuryl alcohol|Tetrachloromethane,1.033412309252322,5
+17475,CCCCCCCCO,O=Cc1ccccc1,CCCCOC(C)=O,CC(=O)CC(C)(C)O,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Octanol|Benzaldehyde|Butyl acetate|Diacetone alcohol|Furfuryl alcohol,0.961971765434348,5
+11419,OCCCl,CC(=O)C(C)C,CC(C)=O,ClC(Cl)Cl,CCOP(=O)(OCC)OCC,20.0,20.0,20.0,20.0,20.0,2-Chloroethanol|3-Methyl-2-butanone|Acetone|Trichloromethane|Triethyl phosphate,1.0313120747277007,5
+18437,CCCCCCCCO,CC(C)=O,O=Cc1ccccc1,c1ccccc1,CCCCOC(C)=O,20.0,20.0,20.0,20.0,20.0,1-Octanol|Acetone|Benzaldehyde|Benzene|Butyl acetate,0.8897856205282245,5
+12928,CCCCO,CCCCOCCCC,CCOCC,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|Dibutyl ether|Diethyl ether|Pyridine|Tetrachloromethane,0.9091115820264536,5
+16744,CCCCO,CCCCCCCCO,CC(=O)CC(C)C,O=Cc1ccccc1,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|4-Methyl-2-pentanone|Benzaldehyde|Furfuryl alcohol,0.9084904900066726,5
+10854,CC(=O)CC(C)C,CCOCC,CCO,C[N+](=O)[O-],ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,4-Methyl-2-pentanone|Diethyl ether|Ethanol|Nitromethane|Tetrachloromethane,0.9388791203809034,5
+12213,CC(O)C(C)O,CC(C)=O,CCOCC,CCO,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"2,3-Butanediol|Acetone|Diethyl ether|Ethanol|Pyridine",0.8507537842282733,5
+13875,OCc1ccccc1,CCCCOC(C)=O,OCc1ccco1,C[N+](=O)[O-],c1ccncc1,20.0,20.0,20.0,20.0,20.0,Benzyl alcohol|Butyl acetate|Furfuryl alcohol|Nitromethane|Pyridine,1.0324742128262494,5
+14862,OCCO,OCCCO,CCCCCCCCO,CC(C)=O,OCc1ccccc1,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1,3-Propanediol|1-Octanol|Acetone|Benzyl alcohol",0.9494210963764096,5
+14021,CCCCO,CCOCC,CCO,CCOC(=O)c1ccccc1,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Butanol|Diethyl ether|Ethanol|Ethyl benzoate|Furfuryl alcohol,0.8865636313256324,5
+10722,CC(=O)C(C)C,CC(C)=O,CCOCC,CCOCCOCCOCC,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,3-Methyl-2-butanone|Acetone|Diethyl ether|Diethylene glycol diethyl ether|Trichloromethane,0.9044809539226688,5
+9637,CC(C)(N)CO,CC(C)=O,O=Cc1ccccc1,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"2-Amino-2-methyl-1-propanol|Acetone|Benzaldehyde|N,N-Dimethylaniline|Tetrachloromethane",1.0410541874128096,5
+17395,CC(C)=O,NCCNCCN,CCO,ClC(Cl)Cl,CCOP(=O)(OCC)OCC,20.0,20.0,20.0,20.0,20.0,Acetone|Bis(2-aminoethyl)amine|Ethanol|Trichloromethane|Triethyl phosphate,1.0103761526901105,5
+14947,CCCCCCCCO,CCCCOCCCC,CCOCC,CCO,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Octanol|Dibutyl ether|Diethyl ether|Ethanol|Furfuryl alcohol,0.8348859661225877,5
+18324,CCCCO,CCCCCCCCO,CCCCOCCCC,CCOCC,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|Dibutyl ether|Diethyl ether|Tetrachloromethane,0.8797330921086463,5
+17877,CCCCCCCCO,CC(C)=O,OCc1ccccc1,OCc1ccco1,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|Acetone|Benzyl alcohol|Furfuryl alcohol|N,N-Dimethylaniline",0.9391470295255636,5
+11473,CC(C)=O,OCc1ccccc1,CCCCOC(C)=O,CCOCC,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Acetone|Benzyl alcohol|Butyl acetate|Diethyl ether|Tetrachloromethane,0.9591178970581212,5
+16042,CCOCCO,CCCC[C@@H](O)CC,CC(C)=O,CCO,NCCNCCNCCN,20.0,20.0,20.0,20.0,20.0,"2-Ethoxyethanol|3-Heptanol, (S)-|Acetone|Ethanol|N,N'-Bis(2-aminoethyl)-1,2- ethanediamine",0.8818037391516736,5
+9828,CCCCCCCCO,OCc1ccccc1,CN(C)c1ccccc1,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"1-Octanol|Benzyl alcohol|N,N-Dimethylaniline|Pyridine|Tetrachloromethane",1.040977710243657,5
+15198,CC(C)CCO,O=Cc1ccccc1,CCO,OCc1ccco1,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"3-Methyl-1-butanol|Benzaldehyde|Ethanol|Furfuryl alcohol|N,N-Dimethylaniline",0.9382840402676078,5
+14696,CCOc1ccccc1N,CCOCCO,CC(=O)C(C)C,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,2-Ethoxyaniline|2-Ethoxyethanol|3-Methyl-2-butanone|Ethanol|Trichloromethane,0.9673133537108198,5
+11717,CCCCO,CC(=O)CC(C)C,CCCCOC(C)=O,C[N+](=O)[O-],ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|4-Methyl-2-pentanone|Butyl acetate|Nitromethane|Tetrachloromethane,0.9882712707518424,5
+17462,O=Cc1ccccc1,CCOCC,CCO,CCOC(=O)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,Benzaldehyde|Diethyl ether|Ethanol|Ethyl benzoate|Pyridine,0.9111959286935098,5
+18312,CCOCCO,CC(=O)C(C)C,CCCCCNCCCCC,CCO,CCOC(=O)CCl,20.0,20.0,20.0,20.0,20.0,2-Ethoxyethanol|3-Methyl-2-butanone|Dipentylamine|Ethanol|Ethyl chloroacetate,0.8782741107787251,5
+17478,CCCCO,c1ccc2scnc2c1,CCOCC,CCO,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|Benzothiazole|Diethyl ether|Ethanol|Tetrachloromethane,0.9580038784067256,5
+18456,CCCCO,CCCCOCCCC,CCOCC,CCO,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Butanol|Dibutyl ether|Diethyl ether|Ethanol|Pyridine,0.8126852213073085,5
+11117,CC(C)CCO,O=Cc1ccccc1,CCCCOC(C)=O,CCO,c1ccncc1,20.0,20.0,20.0,20.0,20.0,3-Methyl-1-butanol|Benzaldehyde|Butyl acetate|Ethanol|Pyridine,0.898873240259507,5
+13624,OCCO,OCCCO,CC(C)(N)CO,OCc1ccco1,OCC(O)CO,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1,3-Propanediol|2-Amino-2-methyl-1-propanol|Furfuryl alcohol|Glycerol",1.0939448377679464,5
+18275,CC(C)=O,c1ccccc1,OCc1ccco1,N#CCCCCC#N,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"Acetone|Benzene|Furfuryl alcohol|Hexanedinitrile|N,N-Dimethylaniline",0.9443584496416644,5
+11729,OCCCO,CCCCCCCCO,O=Cc1ccccc1,OCc1ccccc1,CCO,20.0,20.0,20.0,20.0,20.0,"1,3-Propanediol|1-Octanol|Benzaldehyde|Benzyl alcohol|Ethanol",0.9338435330426426,5
+14974,CCCCO,CCCCC(CC)CO,c1ccccc1,CCCCOC(C)=O,CCO,20.0,20.0,20.0,20.0,20.0,1-Butanol|2-Ethyl-1-hexanol|Benzene|Butyl acetate|Ethanol,0.843781922770678,5
+18370,CCCCCCCCCCCCCCO,CCOCCO,CC(C)=O,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Tetradecanol|2-Ethoxyethanol|Acetone|Ethanol|Trichloromethane,0.9195038373925348,5
+10776,CCCCO,CC(C)=O,CCO,C[N+](=O)[O-],ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Butanol|Acetone|Ethanol|Nitromethane|Tetrachloromethane,0.9481931458451258,5
+16675,CCCCO,CCCCCCCCO,CC(C)=O,CCOCC,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|1-Octanol|Acetone|Diethyl ether|N,N-Dimethylaniline",0.8204164051353748,5
+14522,c1ccccc1,CSSC,CCO,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"Benzene|Dimethyl disulfide|Ethanol|N,N-Dimethylaniline|Tetrachloromethane",1.013584757251845,5
+12810,CC(C)CCO,CC(C)=O,CCOCC,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"3-Methyl-1-butanol|Acetone|Diethyl ether|N,N-Dimethylaniline|Pyridine",0.8553691839503625,5
+12059,CCCCCCCCO,CC(C)CCO,CC(C)=O,CN(C)c1ccccc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"1-Octanol|3-Methyl-1-butanol|Acetone|N,N-Dimethylaniline|Tetrachloromethane",0.9399913668332656,5
+16672,CCCCO,c1ccccc1,CCCCOC(C)=O,CCCCOCCCC,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Butanol|Benzene|Butyl acetate|Dibutyl ether|Pyridine,0.8602743706698015,5
+16378,CCCCO,CCCCOC(C)=O,CN(C)c1ccccc1,C[N+](=O)[O-],c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|Butyl acetate|N,N-Dimethylaniline|Nitromethane|Pyridine",0.9484049304776944,5
+11223,CC(=O)C(C)C,c1ccccc1,CCO,CC(=O)OCCC(C)C,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,3-Methyl-2-butanone|Benzene|Ethanol|Isopentyl acetate|Trichloromethane,0.9358470578602242,5
+16073,OCCCO,CC(C)CCO,NC=O,OCc1ccco1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1,3-Propanediol|3-Methyl-1-butanol|Formamide|Furfuryl alcohol|Pyridine",1.0149731011990626,5
+13985,CCCCOC(C)=O,CCOCC,CN(C)c1ccccc1,C[N+](=O)[O-],ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,"Butyl acetate|Diethyl ether|N,N-Dimethylaniline|Nitromethane|Tetrachloromethane",0.99446842676225,5
+19122,CC(C)=O,CCOCC,CCO,C[N+](=O)[O-],c1ccncc1,20.0,20.0,20.0,20.0,20.0,Acetone|Diethyl ether|Ethanol|Nitromethane|Pyridine,0.8732858627302236,5
+18559,CCCCCCCCO,CC(C)=O,CCCCOC(C)=O,CCOCC,CN(C)c1ccccc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|Acetone|Butyl acetate|Diethyl ether|N,N-Dimethylaniline",0.8374513038957587,5
+13594,OCCCO,CC(C)CCO,CCO,NC=O,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1,3-Propanediol|3-Methyl-1-butanol|Ethanol|Formamide|Pyridine",0.9396054536076596,5
+17392,OCCO,CCCCO,CC(C)(N)CO,CCO,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,"1,2-Ethanediol|1-Butanol|2-Amino-2-methyl-1-propanol|Ethanol|Furfuryl alcohol",0.9451980542304168,5
+11624,CCCCCCCCO,O=Cc1ccccc1,CCOC(=O)c1ccccc1,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1-Octanol|Benzaldehyde|Ethyl benzoate|N,N-Dimethylaniline|Pyridine",0.9694494554639448,5
+14852,CC(C)=O,CCCCOC(C)=O,CCOCC,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Acetone|Butyl acetate|Diethyl ether|Pyridine|Tetrachloromethane,0.9519011774101444,5
+12694,OCCCO,CCCCCCCCO,CC(C)=O,OCc1ccccc1,CCO,20.0,20.0,20.0,20.0,20.0,"1,3-Propanediol|1-Octanol|Acetone|Benzyl alcohol|Ethanol",0.8936615886902344,5
+12636,CC(C)CC(=O)CC(C)CC(C)C,CC(=O)C(C)C,CC(C)=O,c1ccccc1,CCO,20.0,20.0,20.0,20.0,20.0,"2,6,8-Trimethyl-4-nonanone|3-Methyl-2-butanone|Acetone|Benzene|Ethanol",0.8276357707823614,5
+18103,CCCCOC(C)=O,CC(=O)CC(C)(C)O,CCO,OCc1ccco1,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,Butyl acetate|Diacetone alcohol|Ethanol|Furfuryl alcohol|Nitromethane,0.9675856484327778,5
+17916,CC(=O)C(C)C,c1ccccc1,COCCOCCO,CCO,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,3-Methyl-2-butanone|Benzene|Diethylene glycol monomethyl ether|Ethanol|Trichloromethane,0.962261748290129,5
+13387,CCCCO,CCCCCCCCO,CCCCC(CC)CO,CC(C)=O,c1ccccc1,20.0,20.0,20.0,20.0,20.0,1-Butanol|1-Octanol|2-Ethyl-1-hexanol|Acetone|Benzene,0.8221977083748366,5
+15459,CCOCCO,CC(=O)C(C)C,CCCCCNCCCCC,CCCCCCCOC(C)=O,ClC(Cl)Cl,20.0,20.0,20.0,20.0,20.0,2-Ethoxyethanol|3-Methyl-2-butanone|Dipentylamine|Heptyl acetate|Trichloromethane,0.9360556111133908,5
+9741,CC(=O)CC(C)C,CC(C)=O,c1ccccc1,CCO,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,4-Methyl-2-pentanone|Acetone|Benzene|Ethanol|Furfuryl alcohol,0.8813971224937888,5
+12426,CCCCCCCCO,O=Cc1ccccc1,CCO,c1ccncc1,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,1-Octanol|Benzaldehyde|Ethanol|Pyridine|Tetrachloromethane,0.9995222363155168,5
+10799,CCCCCCCCO,CCCCOC(C)=O,CCCCOCCCC,CCOCC,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Octanol|Butyl acetate|Dibutyl ether|Diethyl ether|Furfuryl alcohol,0.8435156247531417,5
+13200,CCCCO,N#Cc1ccccc1,CCO,CN(C)c1ccccc1,c1ccncc1,20.0,20.0,20.0,20.0,20.0,"1-Butanol|Benzonitrile|Ethanol|N,N-Dimethylaniline|Pyridine",0.902834545163426,5
+14684,CCCCOC(C)=O,CCOCC,CCOC(=O)c1ccccc1,C[N+](=O)[O-],c1ccncc1,20.0,20.0,20.0,20.0,20.0,Butyl acetate|Diethyl ether|Ethyl benzoate|Nitromethane|Pyridine,0.937576700156299,5
+10949,CC(=O)CC(C)C,O=Cc1ccccc1,c1ccccc1,CCO,c1ccncc1,20.0,20.0,20.0,20.0,20.0,4-Methyl-2-pentanone|Benzaldehyde|Benzene|Ethanol|Pyridine,0.910024316290269,5
+18507,CC(C)=O,O=Cc1ccccc1,CC(=O)CC(C)(C)O,CCO,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,Acetone|Benzaldehyde|Diacetone alcohol|Ethanol|Nitromethane,0.930973873781446,5
+14055,CC(C)=O,OCc1ccccc1,CCO,CN(C)c1ccccc1,C[N+](=O)[O-],20.0,20.0,20.0,20.0,20.0,"Acetone|Benzyl alcohol|Ethanol|N,N-Dimethylaniline|Nitromethane",0.924714451690311,5
+16216,CCCCO,CCCCC(CC)CO,c1ccccc1,CCCCOC(C)=O,OCc1ccco1,20.0,20.0,20.0,20.0,20.0,1-Butanol|2-Ethyl-1-hexanol|Benzene|Butyl acetate|Furfuryl alcohol,0.9065561922924256,5
+17732,CCCCO,CCOCC,CSSC,CCO,c1ccncc1,20.0,20.0,20.0,20.0,20.0,1-Butanol|Diethyl ether|Dimethyl disulfide|Ethanol|Pyridine,0.8628387103427353,5
+13833,O=Cc1ccccc1,c1ccccc1,CCCCOC(C)=O,CCCCOCCCC,ClC(Cl)(Cl)Cl,20.0,20.0,20.0,20.0,20.0,Benzaldehyde|Benzene|Butyl acetate|Dibutyl ether|Tetrachloromethane,0.9812314512443294,5
